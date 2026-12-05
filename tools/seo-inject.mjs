@@ -105,10 +105,42 @@ function classify(file) {
 /** App story pages -> the thing they're selling. */
 const APPS = {
   'apps/pilgrim.html': {
-    name: 'Pilgrim',
+    name: 'Pilgrim Bible',
     os: 'iOS',
     category: 'LifestyleApplication',
     url: 'https://apps.apple.com/us/app/pilgrim-bible-prayer/id6769929244',
+    featureList: [
+      'Bible reader with 15 translations',
+      'Scroll, one verse at a time',
+      'Highlights, notes, and bookmarks',
+      'Commentary beside the verse',
+      'Reading plans, including plans read with someone else',
+    ],
+    screenshot: [
+      'https://everlight-digital.com/assets/apps/pilgrim/shot-1.png',
+      'https://everlight-digital.com/assets/apps/pilgrim/shot-2.png',
+      'https://everlight-digital.com/assets/apps/pilgrim/shot-3.png',
+      'https://everlight-digital.com/assets/apps/pilgrim/shot-4.png',
+    ],
+    offers: [{ '@type': 'Offer', price: '0', priceCurrency: 'USD' }],
+  },
+  'apps/prayerlist.html': {
+    name: 'Pilgrim: Prayer List',
+    os: 'iOS',
+    category: 'LifestyleApplication',
+    url: 'https://apps.apple.com/app/id6813986018',
+    featureList: [
+      'Personal prayer list with no count cap',
+      'Prayer session',
+      'Answered prayers',
+      'Named lists, People, reminders, Home Screen widget, and year-end on Plus',
+    ],
+    offers: [
+      { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free personal prayer list' },
+      { '@type': 'Offer', price: '2.99', priceCurrency: 'USD', description: 'Plus monthly' },
+      { '@type': 'Offer', price: '14.99', priceCurrency: 'USD', description: 'Plus yearly' },
+      { '@type': 'Offer', price: '49.99', priceCurrency: 'USD', description: 'Plus lifetime' },
+    ],
   },
   'apps/regen.html': {
     name: 'Regen',
@@ -126,9 +158,19 @@ const APPS = {
     name: 'Chrona',
     os: 'iOS, macOS',
     category: 'ProductivityApplication',
-    // Not on the App Store yet — points at its own page until 1.0 is approved,
-    // at which point swap in the apps.apple.com URL (and the buttons on the page).
-    url: 'https://everlight-digital.com/apps/chrona.html',
+    url: 'https://apps.apple.com/us/app/chrona-calendar-tasks/id6788943940',
+    featureList: [
+      'Natural-language Quick Add',
+      'Month, week, and day calendar',
+      'Calendar Sets',
+      'Tasks, habits, and time blocking on Chrona Pro',
+    ],
+    screenshot: [
+      'https://everlight-digital.com/assets/apps/chrona/shot-1.png',
+      'https://everlight-digital.com/assets/apps/chrona/shot-2.png',
+      'https://everlight-digital.com/assets/apps/chrona/shot-3.png',
+    ],
+    offers: [{ '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free calendar and Quick Add' }],
   },
   'apps/olive.html': {
     name: 'Olive',
@@ -166,17 +208,19 @@ function jsonLd(file, kind, title, desc) {
   if (kind === 'app') {
     const app = APPS[file];
     if (!app) return null;
-    return [
-      {
-        '@type': 'SoftwareApplication',
-        name: app.name,
-        description: desc,
-        url: app.url,
-        operatingSystem: app.os,
-        applicationCategory: app.category,
-        publisher: { '@id': `${ORIGIN}/#org` },
-      },
-    ];
+    const node = {
+      '@type': 'SoftwareApplication',
+      name: app.name,
+      description: desc,
+      url: app.url,
+      operatingSystem: app.os,
+      applicationCategory: app.category,
+      publisher: { '@id': `${ORIGIN}/#org` },
+    };
+    if (app.featureList) node.featureList = app.featureList;
+    if (app.screenshot) node.screenshot = app.screenshot;
+    if (app.offers) node.offers = app.offers;
+    return [node];
   }
 
   if (kind === 'article') {

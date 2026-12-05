@@ -434,6 +434,13 @@ th {
 .feature-list .item h3 { margin: 0 0 6px; font-size: 18px; }
 .feature-list .item p { margin: 0; color: var(--el-stone); }
 
+/* FAQ on app story pages. Answers stay in the HTML so they can be indexed. */
+.faq details { border-bottom: 1px solid rgba(14,11,20,0.08); padding: 14px 0; }
+.faq summary { font-weight: 700; cursor: pointer; }
+.faq details p { margin: 8px 0 0; color: var(--el-stone); }
+.related-links { margin: 8px 0 0; padding: 0; list-style: none; }
+.related-links li { margin: 8px 0; }
+
 /* Help / syntax reference -------------------------------------------- */
 pre {
   background: var(--el-cream);
