@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Regen — Everlight Digital</title>
-<meta name="description" content="Regen — Recovery & readiness, at a glance. Made by Everlight Digital.">
-<meta property="og:title" content="Regen — Everlight Digital">
-<meta property="og:description" content="Recovery & readiness, at a glance">
+<title>Regen Recovery App for Apple Watch — Everlight Digital</title>
+<meta name="description" content="Regen reads HRV, resting heart rate, and sleep from Apple Health and gives a daily recovery score. Free score and training call. Base is $2.99 a month. Elite is $7.99 a month.">
+<meta property="og:title" content="Regen Recovery App for Apple Watch">
+<meta property="og:description" content="One recovery score from the Apple Health data you already have. Push, moderate, recover, or rest.">
 <meta property="og:type" content="website">
+<meta name="apple-itunes-app" content="app-id=6764216927">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta name="theme-color" content="#0E0B14">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,63 +22,118 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Everlight Digital — Digital tools for what matters most.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Regen">
-<meta name="twitter:description" content="Regen — Recovery &amp; readiness, at a glance. Made by Everlight Digital.">
+<meta name="twitter:title" content="Regen Recovery App for Apple Watch">
+<meta name="twitter:description" content="Regen reads HRV, resting heart rate, and sleep from Apple Health and gives a daily recovery score. Free score and training call. Base is $2.99 a month. Elite is $7.99 a month.">
 <meta name="twitter:image" content="https://everlight-digital.com/assets/og/default.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Regen","description":"Regen — Recovery & readiness, at a glance. Made by Everlight Digital.","url":"https://apps.apple.com/us/app/id6764216927","operatingSystem":"iOS","applicationCategory":"HealthApplication","publisher":{"@id":"https://everlight-digital.com/#org"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","name":"Regen","description":"Regen reads HRV, resting heart rate, and sleep from Apple Health and gives a daily recovery score. Free score and training call. Base is $2.99 a month. Elite is $7.99 a month.","url":"https://apps.apple.com/us/app/regen-athlete/id6764216927","operatingSystem":"iOS","applicationCategory":"HealthApplication","publisher":{"@id":"https://everlight-digital.com/#org"},"featureList":["Daily recovery score from Apple Health","Push, moderate, recover, or rest","GPS runs with routes and splits","Base session guidance and longer trends","Elite coach"],"screenshot":["https://everlight-digital.com/assets/apps/regen/shot-1.png","https://everlight-digital.com/assets/apps/regen/shot-2.png","https://everlight-digital.com/assets/apps/regen/shot-3.png","https://everlight-digital.com/assets/apps/regen/shot-4.png"],"offers":[{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free recovery score"},{"@type":"Offer","price":"2.99","priceCurrency":"USD","description":"Base monthly"},{"@type":"Offer","price":"23.99","priceCurrency":"USD","description":"Base yearly"},{"@type":"Offer","price":"7.99","priceCurrency":"USD","description":"Elite monthly"},{"@type":"Offer","price":"59.99","priceCurrency":"USD","description":"Elite yearly"}]}]}</script>
 <script src="/brand/analytics.js" defer></script>
 <!-- seo:end -->
 <link rel="stylesheet" href="/brand/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Everlight Digital","item":"https://everlight-digital.com/"},{"@type":"ListItem","position":2,"name":"Regen","item":"https://everlight-digital.com/apps/regen.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Regen?","acceptedAnswer":{"@type":"Answer","text":"Regen is a recovery app for iPhone and Apple Watch. Each morning it reads HRV, resting heart rate, and sleep from Apple Health and gives a 0 to 100 recovery score, a call to push, go moderate, recover, or rest, and one line on which number moved it."}},{"@type":"Question","name":"Do I need a Whoop or an Oura ring?","acceptedAnswer":{"@type":"Answer","text":"No. Regen uses Apple Health. If your Apple Watch, or another device that writes to Apple Health, already records HRV, resting heart rate, sleep, and workouts, Regen can read those. You do not buy a separate band."}},{"@type":"Question","name":"What is free, and what are Base and Elite?","acceptedAnswer":{"@type":"Answer","text":"The daily score, the training call, the one-line why, a session suggestion, GPS tracking with routes and splits, and personal records are free. Base is $2.99 a month or $23.99 a year and adds run-and-lift session guidance and longer trends. Elite is $7.99 a month or $59.99 a year and adds a coach you can ask questions."}},{"@type":"Question","name":"Do I need an account?","acceptedAnswer":{"@type":"Answer","text":"Yes. Regen uses Sign in with Apple, or email and a password, so the derived scores can sync between iPhone and Apple Watch and survive a reinstall."}},{"@type":"Question","name":"Does Regen upload my Apple Health samples?","acceptedAnswer":{"@type":"Answer","text":"Raw HealthKit samples are read on the phone and are not uploaded. Daily summaries Regen derives, such as HRV, resting heart rate, and sleep duration, plus workouts, check-ins, and goals, sync to your private account so they are on the devices you sign in on. Regen has no ads and does not sell data."}},{"@type":"Question","name":"When does the recovery score start?","acceptedAnswer":{"@type":"Answer","text":"Regen needs at least 7 days of data before it will score, and about two weeks before the score settles against your own baseline. A single morning number is compared with your trend, not with someone else's chart."}}]}]}</script>
 </head>
 <body>
 <header class="site-header"><div class="wrap">
   <a class="brand" href="/"><img src="/brand/beacon-gradient.svg" alt="Everlight Digital Logo">Everlight Digital</a>
-  <nav><a href="/#apps">Apps</a><a href="/journal/">Journal</a></nav>
+  <nav><a href="/#apps">Apps</a><a href="/journal/">Journal</a><a href="#faq">FAQ</a></nav>
 </div></header>
 
 <section class="story-hero"><div class="wrap">
-  <img class="icon" src="/assets/apps/regen/icon.png" alt="Regen Recovery & Readiness App Icon">
+  <img class="icon" src="/assets/apps/regen/icon.png" alt="Regen app icon">
   <div>
     <h1>Regen</h1>
-    <div class="tag">Recovery & readiness, at a glance</div>
-    <div class="platform">iOS</div>
-    <a class="btn btn--onlight" href="https://apps.apple.com/us/app/regen-athlete/id6764216927">Get it on the App Store</a>
+    <div class="tag">A recovery score from the Apple Health data you already have</div>
+    <div class="platform">iPhone and Apple Watch</div>
+    <a class="btn btn--onlight" href="https://apps.apple.com/us/app/regen-athlete/id6764216927">Get Regen on the App Store</a>
   </div>
 </div></section>
 
 <section class="section"><div class="wrap" style="max-width:760px">
-  <p class="eyebrow">The problem</p>
-  <p style="font-size:19px;color:var(--el-stone)">Your watch or ring collects sleep, heart rate, and workout data all day, but most fitness apps hand it back as a wall of charts with no clear answer to the actual question: am I ready to push today, or should I back off? Regen pulls in your HealthKit data and turns it into one clear recovery read, so you can make that call in seconds instead of interpreting graphs.</p>
+  <p class="eyebrow">Push, or back off</p>
+  <p style="font-size:19px;color:var(--el-stone)">A watch collects sleep, heart rate, and workouts all day. Regen turns HRV, resting heart rate, and sleep from Apple Health into one recovery score, from 0 to 100, and a plain call: push, go moderate, recover, or rest. One line says which number moved the score. It is a training suggestion from your own trend, not a diagnosis.</p>
+  <p style="font-size:19px;color:var(--el-stone)">You do not log a new morning measurement and you do not buy a separate band. If Apple Health already has the data, Regen can read it.</p>
 </div></section>
 
-<section class="section section--tint"><div class="wrap">
-  <p class="eyebrow">What it does</p>
+<section class="section section--tint" id="features"><div class="wrap">
+  <p class="eyebrow">What you can do</p>
+  <h2>A morning answer, then the session</h2>
   <div class="feature-list">
-    <div class="item"><h3>One recovery score, not ten charts</h3><p>Sleep, heart rate variability, and strain roll up into a single daily readiness read.</p></div>
-    <div class="item"><h3>Built on your own data</h3><p>Pulls straight from HealthKit — whatever your watch or ring already tracks — instead of asking you to log anything new.</p></div>
-    <div class="item"><h3>Trends over time, not just today</h3><p>See how recovery is trending across weeks, so you can catch overtraining before it turns into a setback.</p></div>
+    <div class="item"><h3>One recovery score</h3><p>HRV, resting heart rate, sleep, and recent training load roll into a single daily score against your baseline.</p></div>
+    <div class="item"><h3>A call you can act on</h3><p>Push, moderate, recover, or rest, plus one line on what moved it. The free tier keeps that answer.</p></div>
+    <div class="item"><h3>Runs on the phone</h3><p>GPS tracking with routes and splits, and personal records, are free. Start a run from the session when the day calls for one.</p></div>
+    <div class="item"><h3>Apple Watch</h3><p>Regen has a Watch app and a complication. The score is there when you raise your wrist. Complications refresh on the Watch's schedule.</p></div>
+    <div class="item"><h3>Longer trends on Base</h3><p>Base adds run-and-lift session guidance and a longer look at the trend, so a slow slide is visible before it becomes a layoff.</p></div>
+    <div class="item"><h3>A coach on Elite</h3><p>Elite adds a coach you can ask questions. Optional Coach Notes send a sanitized workout summary, not the raw Health samples, to write the note.</p></div>
   </div>
 </div></section>
 
 <section class="section"><div class="wrap">
   <p class="eyebrow">A look inside</p>
+  <h2>Regen on iPhone</h2>
   <div class="shot-strip">
-    <img src="/assets/apps/regen/shot-1.png" alt="Regen daily readiness — know when to push hard" loading="lazy">
-    <img src="/assets/apps/regen/shot-2.png" alt="Regen recovery detail" loading="lazy">
-    <img src="/assets/apps/regen/shot-3.png" alt="Regen trends over time" loading="lazy">
-    <img src="/assets/apps/regen/shot-4.png" alt="Regen recommendations" loading="lazy">
+    <img src="/assets/apps/regen/shot-1.png" alt="Regen daily readiness score on iPhone" loading="lazy">
+    <img src="/assets/apps/regen/shot-2.png" alt="Regen recovery detail from Apple Health" loading="lazy">
+    <img src="/assets/apps/regen/shot-3.png" alt="Regen recovery trends over several weeks" loading="lazy">
+    <img src="/assets/apps/regen/shot-4.png" alt="Regen training recommendation for the day" loading="lazy">
   </div>
+</div></section>
+
+<section class="section section--tint" id="plus"><div class="wrap" style="max-width:760px">
+  <p class="eyebrow">Price</p>
+  <h2>The morning score is free</h2>
+  <p style="font-size:19px;color:var(--el-stone)">The score, the call, the one-line why, a session suggestion, GPS routes and splits, and personal records are free. Base is $2.99 a month or $23.99 a year. Elite is $7.99 a month or $59.99 a year. Sign in with Apple, or with email, so the derived numbers can sync to the Watch. Raw Apple Health samples stay on the device.</p>
+</div></section>
+
+<section class="section" id="faq"><div class="wrap" style="max-width:760px">
+  <p class="eyebrow">Questions</p>
+  <h2>Regen FAQ</h2>
+  <div class="faq">
+    <details>
+      <summary>What is Regen?</summary>
+      <p>Regen is a recovery app for iPhone and Apple Watch. Each morning it reads HRV, resting heart rate, and sleep from Apple Health and gives a 0 to 100 recovery score, a call to push, go moderate, recover, or rest, and one line on which number moved it.</p>
+    </details>
+    <details>
+      <summary>Do I need a Whoop or an Oura ring?</summary>
+      <p>No. Regen uses Apple Health. If your Apple Watch, or another device that writes to Apple Health, already records HRV, resting heart rate, sleep, and workouts, Regen can read those. You do not buy a separate band.</p>
+    </details>
+    <details>
+      <summary>What is free, and what are Base and Elite?</summary>
+      <p>The daily score, the training call, the one-line why, a session suggestion, GPS tracking with routes and splits, and personal records are free. Base is $2.99 a month or $23.99 a year and adds run-and-lift session guidance and longer trends. Elite is $7.99 a month or $59.99 a year and adds a coach you can ask questions.</p>
+    </details>
+    <details>
+      <summary>Do I need an account?</summary>
+      <p>Yes. Regen uses Sign in with Apple, or email and a password, so the derived scores can sync between iPhone and Apple Watch and survive a reinstall.</p>
+    </details>
+    <details>
+      <summary>Does Regen upload my Apple Health samples?</summary>
+      <p>Raw HealthKit samples are read on the phone and are not uploaded. Daily summaries Regen derives, such as HRV, resting heart rate, and sleep duration, plus workouts, check-ins, and goals, sync to your private account so they are on the devices you sign in on. Regen has no ads and does not sell data.</p>
+    </details>
+    <details>
+      <summary>When does the recovery score start?</summary>
+      <p>Regen needs at least 7 days of data before it will score, and about two weeks before the score settles against your own baseline. A single morning number is compared with your trend, not with someone else's chart.</p>
+    </details>
+  </div>
+</div></section>
+
+<section class="section section--tint"><div class="wrap" style="max-width:760px">
+  <p class="eyebrow">Keep reading</p>
+  <h2>From the journal</h2>
+  <ul class="related-links">
+    <li><a href="/journal/best-recovery-hrv-apps-apple-watch">Recovery and HRV apps for Apple Watch</a></li>
+    <li><a href="/journal/regen-recovery-scores-explained">What a recovery score is telling you</a></li>
+    <li><a href="/journal/regen-hrv-for-athletes">HRV for athletes</a></li>
+    <li><a href="/journal/regen-catching-overtraining-early">Catching overtraining early</a></li>
+    <li><a href="/journal/regen-rest-days">Rest days and the morning call</a></li>
+  </ul>
 </div></section>
 
 <section class="section"><div class="wrap" style="max-width:680px;text-align:center">
   <p class="eyebrow">Who it's for</p>
-  <p style="font-size:19px;color:var(--el-stone)">Anyone training regularly who wears an Apple Watch or similar device and wants a straight answer on recovery instead of raw data to decode themselves.</p>
+  <p style="font-size:19px;color:var(--el-stone)">Someone who trains and already wears an Apple Watch, and wants a straight morning answer instead of a wall of charts.</p>
   <div class="made-by">
-    <p style="margin:0 0 12px">Made by <a href="/">Everlight Digital</a> — intentional tools for what matters most.</p>
-    <a class="btn btn--primary" href="https://apps.apple.com/us/app/regen-athlete/id6764216927">Get it on the App Store</a>
+    <p style="margin:0 0 12px">Made by <a href="/">Everlight Digital</a>.</p>
+    <a class="btn btn--primary" href="https://apps.apple.com/us/app/regen-athlete/id6764216927">Get Regen on the App Store</a>
   </div>
-  <p style="margin-top:24px"><a href="/journal/regen-recovery-scores-explained">Read: what your recovery score is really telling you →</a></p>
-  <p><a href="/regen/privacy">Regen privacy policy</a></p>
+  <p style="margin-top:24px"><a href="/regen/support">Regen support</a> &middot; <a href="/regen/privacy">Privacy policy</a></p>
 </div></section>
 
 <footer class="site-footer">
@@ -88,10 +144,12 @@
     </div>
     <div>
       <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">Apps</strong>
-      <a href="/apps/pilgrim">Pilgrim</a>
-      <a href="/apps/shepherd">Shepherd</a>
+      <a href="/apps/pilgrim">Pilgrim Bible</a>
+      <a href="/apps/prayerlist">Pilgrim: Prayer List</a>
+      <a href="/apps/chrona">Chrona</a>
       <a href="/apps/olive">Olive</a>
       <a href="/apps/regen">Regen</a>
+      <a href="/apps/shepherd">Shepherd</a>
     </div>
     <div>
       <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">More</strong>
