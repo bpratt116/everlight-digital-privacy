@@ -44,7 +44,7 @@
 <main>
 
 <h1>Margin Privacy Policy</h1>
-<p class="meta">Last updated: November 27, 2026</p>
+<p class="meta">Last updated: December 8, 2026</p>
 
 <p>This Privacy Policy describes how Everlight Digital ("we", "us") handles information when you use Margin: Podcast Player ("Margin") on iPhone and iPad, with its widgets, Apple Watch app and CarPlay support.</p>
 
@@ -60,7 +60,7 @@
 </ul>
 
 <h2>Where Margin Connects</h2>
-<p>Margin keeps your library and listening data on your device; our server only handles shared transcripts and Episode Insights (both described below). When you use it, your device talks directly to these services:</p>
+<p>Margin keeps your library and listening data on your device; our server only handles shared transcripts, Episode Insights and Ask this episode (all described below). When you use it, your device talks directly to these services:</p>
 <ul>
   <li><strong>The podcast publisher you chose.</strong> Feeds, episode audio, artwork, chapters and publisher-provided transcripts are fetched straight from the host named in the show's feed. That host can see the request, as it can for any podcast app, including your IP address. If you add a private feed, its address (and any token in it) is sent to that host only.</li>
   <li><strong>Apple's public podcast search.</strong> Show and episode search, and Top Charts, use Apple's iTunes Search and lookup services. They receive the search text you type (and your device's region for charts), nothing else.</li>
@@ -86,18 +86,28 @@
 <ul>
   <li><strong>What is sent:</strong> the same one-way hash of the episode described above, and Apple's signed record of your Margin Plus purchase so our server can check that Plus is active. That record comes from Apple's StoreKit and contains purchase details such as the product, purchase and expiry dates, and a transaction number. It does not contain your name, email, payment details or Apple ID.</li>
   <li><strong>How it is used:</strong> only to confirm Plus and to apply a fair-use limit of 20 new insights per day. The transaction number is kept for that daily count and then discarded. We do not link it to anything else about you.</li>
-  <li><strong>AI processing:</strong> to write the insights, the shared transcript text (never audio, and nothing about you) is sent to AI services: Cloudflare Workers AI, and DeepSeek through OpenRouter. They receive only the transcript text and return the insights. The finished insights are stored with the episode's hash so other members can see them without repeating the work.</li>
+  <li><strong>AI processing:</strong> to write the insights, the shared transcript text (never audio, and nothing about you) is sent to AI services: Cloudflare Workers AI, and OpenAI&rsquo;s model through OpenRouter. They receive only the transcript text and return the insights. The finished insights are stored with the episode's hash so other members can see them without repeating the work.</li>
   <li><strong>Insights may contain mistakes.</strong> They are written by AI from an automatic transcript.</li>
 </ul>
 
+<h2>Ask this episode (Margin Plus)</h2>
+<p>Margin Plus members can type questions about an episode and get answers drawn from its shared transcript, with quotes that jump to that moment. Margin asks your permission before your first question is sent, and you can withdraw it in the app.</p>
+<ul>
+  <li><strong>What is sent:</strong> your question, up to six earlier messages from the same conversation, the one-way hash of the episode described above, and Apple&rsquo;s signed record of your Margin Plus purchase (the same record described under Episode Insights).</li>
+  <li><strong>AI processing:</strong> our server sends your question, those earlier messages and the episode&rsquo;s transcript text to OpenAI&rsquo;s model through OpenRouter to write the answer. Please don&rsquo;t include personal information in your questions.</li>
+  <li><strong>What we keep:</strong> Margin does not store your questions or the answers. Our server logs only counts, timing and cost, never the text. The conversation stays on your iPhone and is cleared when you close the app.</li>
+  <li><strong>Monthly limit:</strong> to apply a limit of 100 questions a month, our server keeps a count against your purchase&rsquo;s transaction number. The count is cleared at the start of each month and is not linked to anything else about you.</li>
+  <li><strong>Answers may contain mistakes.</strong> They are written by AI from an automatic transcript.</li>
+</ul>
+
 <h2>Subscriptions</h2>
-<p>Margin is free to download, and following, searching, playing and downloading podcasts stay free. Margin Plus is an optional auto-renewing subscription (monthly, or yearly with a free trial). Purchases, renewals, cancellations and refunds are handled entirely by Apple through your Apple Account. We never receive your name, payment details or Apple ID. The app checks your Plus status on your device using Apple&rsquo;s StoreKit. The only time your purchase record is sent to us is when you ask for Episode Insights (see above). You can manage or cancel your subscription in <em>iOS Settings &rarr; [your name] &rarr; Subscriptions</em>, or from <em>Settings &rarr; Margin Plus</em> in the app.</p>
+<p>Margin is free to download, and following, searching, playing and downloading podcasts stay free. Margin Plus is an optional auto-renewing subscription (monthly, or yearly with a free trial). Purchases, renewals, cancellations and refunds are handled entirely by Apple through your Apple Account. We never receive your name, payment details or Apple ID. The app checks your Plus status on your device using Apple&rsquo;s StoreKit. The only times your purchase record is sent to us are when you ask for Episode Insights or use Ask this episode (see above). You can manage or cancel your subscription in <em>iOS Settings &rarr; [your name] &rarr; Subscriptions</em>, or from <em>Settings &rarr; Margin Plus</em> in the app.</p>
 
 <h2>How We Use Information</h2>
-<p>We do not use your personal information, because we never receive it. We hold the shared transcript text and Episode Insights described above, which contain no information about you, and a Plus transaction number for one day when you use Episode Insights.</p>
+<p>We do not use your personal information, because we never receive it. We hold the shared transcript text and Episode Insights described above, which contain no information about you, a Plus transaction number for one day when you use Episode Insights, and a monthly question count when you use Ask this episode. We do not keep the questions you ask.</p>
 
 <h2>How We Share Information</h2>
-<p>We do not sell your data. Margin contains no advertising, no third-party analytics, no crash-reporting SDK and no tracking SDK. Its network connections are the ones listed under &ldquo;Where Margin Connects&rdquo; above. Transcript text may be processed by the AI services named under Episode Insights.</p>
+<p>We do not sell your data. Margin contains no advertising, no third-party analytics, no crash-reporting SDK and no tracking SDK. Its network connections are the ones listed under &ldquo;Where Margin Connects&rdquo; above. Transcript text, and the questions you ask in Ask this episode, may be processed by the AI services named above.</p>
 
 <h2>Children</h2>
 <p>Margin is a general-audience podcast player and is not directed to children under 13. It does not knowingly collect personal information from anyone, of any age.</p>
