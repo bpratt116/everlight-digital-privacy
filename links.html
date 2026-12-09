@@ -43,6 +43,7 @@
   .lib-signup form{display:flex;gap:8px;flex-wrap:wrap}
   .lib-signup input{flex:1 1 200px;padding:12px;border-radius:var(--el-radius-sm);border:1px solid var(--el-stone);background:var(--el-ink);color:var(--el-cream)}
   .lib-signup button{padding:12px 18px;border:0;border-radius:var(--el-radius-sm);background:var(--el-gradient);color:#fff;font-weight:700}
+  .lib-signup a{color:var(--el-cream);font-weight:700;text-decoration:underline}
   .lib-foot{text-align:center;margin-top:28px;font-size:.8rem;color:var(--el-stone)}.lib-foot a{color:var(--el-mist)}
 </style>
 </head>
@@ -66,10 +67,7 @@
     <h2>Get updates</h2>
     <p>New apps and occasional notes. No spam.</p>
     <!-- TODO(Resend): no backend yet. Wire this form to a Resend audience endpoint. -->
-    <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Coming soon';">
-      <input type="email" placeholder="you@example.com" aria-label="Email" required>
-      <button type="submit">Notify me</button>
-    </form>
+    <p><a href="mailto:brendan@everlight-digital.com?subject=Everlight%20updates">Email me to get updates</a></p>
   </section>
   <p class="lib-foot"><a href="/">everlight-digital.com</a> · <a href="/privacy">Privacy</a></p>
 </main>
