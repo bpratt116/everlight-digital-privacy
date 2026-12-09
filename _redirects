@@ -1,2 +1,3 @@
+/api/scorekeep/*  https://scorekeep-cards.bpratt116.workers.dev/api/scorekeep/:splat  200!
 /journal/why-calm-software.html  /journal/why-honest-software.html  301
 /journal/why-calm-software       /journal/why-honest-software       301
