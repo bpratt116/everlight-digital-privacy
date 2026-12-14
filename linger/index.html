@@ -551,9 +551,9 @@ footer a:hover { color: var(--brass); }
 <div class="grid three">
 <article class="feature"><h3>Inbox</h3><p>Share a link from another app and it lands in Inbox. You can also open a <span class="kind">linger://add</span> link with a title.</p></article>
 <article class="feature"><h3>Catalog</h3><p>Search fills in a cover and details for movies, shows, books, games, music, and podcasts. Watch titles can open a JustWatch search, and a show can list where it streams.</p></article>
-<article class="feature"><h3>Plan</h3><p>Put an evening on the calendar. With Linger Plus, a location you add can show an Apple Weather forecast. Location is used only when you ask.</p></article>
+<article class="feature"><h3>Plan</h3><p>Put an evening on the calendar from Library. Add a title, a date, and an optional city or address. The city stays as text. There is no forecast.</p></article>
 <article class="feature"><h3>Finished</h3><p>Finished titles move to their own history. Enjoy again starts another round. Delete shows Undo for 5 seconds, and Recently deleted keeps a title for 30 days.</p></article>
-<article class="feature"><h3>Fields and import</h3><p>Add your own text or toggle fields. Import a Letterboxd export, a Goodreads export, or a CSV from the Import button on Shelves.</p></article>
+<article class="feature"><h3>Fields and import</h3><p>Add your own text or toggle fields. Import a Letterboxd export, a Goodreads export, or a CSV from the Import button on Lists.</p></article>
 <article class="feature"><h3>Widgets</h3><p>Home Screen and Lock Screen widgets: Up next, and Upcoming for a saved title that is not out yet. Widgets stay in the free app.</p></article>
 </div>
 </div></section>
@@ -566,7 +566,7 @@ footer a:hover { color: var(--brass); }
 </div>
 <div class="grid three">
 <article class="privacy-card"><h3>In your iCloud</h3><p>The library is stored on your device. If you are signed in to iCloud, it syncs in your private CloudKit database. Everlight Digital cannot read that database. There is no Linger account and no Everlight server holding the library.</p></article>
-<article class="privacy-card"><h3>No trackers</h3><p>The app’s privacy manifests turn tracking off and list no collected data types. The project does not include an analytics or advertising SDK. The network calls are iCloud, WeatherKit when you ask, and the public catalogs named in the policy.</p></article>
+<article class="privacy-card"><h3>No trackers</h3><p>The app’s privacy manifests turn tracking off and list no collected data types. The project does not include an analytics or advertising SDK. The network calls are iCloud and the public catalogs named in the policy.</p></article>
 <article class="privacy-card"><h3>Share a list</h3><p>From a collection you can share that list as text or as an image. That share is titles and kinds, not a full copy of your notes. There is no whole-library export file.</p></article>
 </div>
 </div></section>
@@ -580,14 +580,14 @@ footer a:hover { color: var(--brass); }
 <div class="devices">
 <figure>
 <div class="device" aria-hidden="true">
-<div class="device-main">Shelves</div>
-<div class="tabs"><span>Shelves</span><span>Inbox</span><span>Plan</span><span>Finished</span></div>
+<div class="device-main">Library</div>
+<div class="tabs"><span>Library</span><span>Backlog</span><span>Lists</span><span>History</span></div>
 </div>
-<figcaption>iPhone. Four tabs: Shelves, Inbox, Plan, and Finished. Diagram, not a screenshot.</figcaption>
+<figcaption>iPhone. Four tabs: Library, Backlog, Lists, and History. Diagram, not a screenshot.</figcaption>
 </figure>
 <figure>
 <div class="device pad" aria-hidden="true">
-<div class="side"><span>Shelves</span><span>Inbox</span><span>Plan</span><span>Finished</span></div>
+<div class="side"><span>Library</span><span>Backlog</span><span>Lists</span><span>History</span></div>
 <div class="device-main">The shelf you picked</div>
 </div>
 <figcaption>iPad, wide window. The same tabs sit in a sidebar. Diagram, not a screenshot.</figcaption>
@@ -608,10 +608,9 @@ footer a:hover { color: var(--brass); }
 <tr><th scope="col"> </th><th scope="col">Free</th><th scope="col">Linger Plus</th></tr>
 </thead>
 <tbody>
-<tr><th scope="row">Shelves, Inbox, catalog, notes, episodes, lists, pin, Fields, Plan events, Finished, widgets, iCloud</th><td>Included</td><td>Included</td></tr>
+<tr><th scope="row">Library, Backlog, catalog, notes, episodes, lists, pin, Fields, Plan events, History, widgets, iCloud</th><td>Included</td><td>Included</td></tr>
 <tr><th scope="row">Saved filters you can create</th><td>1</td><td>No cap</td></tr>
 <tr><th scope="row">A saved filter you already have</th><td>Stays usable</td><td>Stays usable</td></tr>
-<tr><th scope="row">Weather on a Plan event with a location</th><td>Not included</td><td>Included</td></tr>
 <tr><th scope="row">Release spotlight</th><td>Not included</td><td>Included</td></tr>
 </tbody>
 </table>
@@ -623,10 +622,10 @@ footer a:hover { color: var(--brass); }
 <div class="faq">
 <details><summary>When can I download Linger?</summary><p>Linger: Downtime is coming to the App Store for iPhone and iPad.</p></details>
 <details><summary>Do I need an account?</summary><p>No. There is no sign-in. If you are signed in to iCloud, the library syncs through your private iCloud database. The app also works from the copy on the device.</p></details>
-<details><summary>What is free, and what is Linger Plus?</summary><p>The app is free. Plus is optional and adds three things: saved filters after the first, weather on a Plan event that has a location, and Release spotlight. Creating the first saved filter is free, and a filter you already have stays usable. Apple displays subscription pricing in your local currency.</p></details>
+<details><summary>What is free, and what is Linger Plus?</summary><p>The app is free. Plus is optional and adds two things: saved filters after the first, and Release spotlight. Creating the first saved filter is free, and a filter you already have stays usable. Apple displays subscription pricing in your local currency.</p></details>
 <details><summary>Where do covers and details come from?</summary><p>Public catalogs: Apple’s iTunes Search, Cinemeta, TVMaze, Open Library, Steam, and Wikipedia. A search sends the text you typed, not your library. You can also add an article, place, restaurant, or website by hand.</p></details>
 <details><summary>Who can see my library?</summary><p>Linger has no social feed and no account. The developer does not receive your library. Synced copies live in your own iCloud.</p></details>
-<details><summary>Can I take my lists with me?</summary><p>You can share one collection as text or as an image, from that collection. Linger does not export the whole library as a file. You can import a Letterboxd export, a Goodreads export, or a CSV from Shelves.</p></details>
+<details><summary>Can I take my lists with me?</summary><p>You can share one collection as text or as an image, from that collection. Linger does not export the whole library as a file. You can import a Letterboxd export, a Goodreads export, or a CSV from Lists.</p></details>
 <details><summary>Does it run on a Mac?</summary><p>No. Not a Mac app. Linger is an iPhone and iPad app, with Home Screen and Lock Screen widgets.</p></details>
 <details><summary>How do I cancel Linger Plus?</summary><p>Purchases go through your Apple Account. In Settings, tap your name, then Subscriptions. Restore purchases is on the Linger Plus screen in the app.</p></details>
 </div>
