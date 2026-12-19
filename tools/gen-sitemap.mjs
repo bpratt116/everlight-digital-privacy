@@ -17,13 +17,14 @@ const CHECK = process.argv.includes('--check');
 const ROOT = path.resolve(import.meta.dirname, '..');
 const OUT = path.join(ROOT, 'sitemap.xml');
 
-const NOT_A_PAGE = new Set(['brand/partials/footer.html']);
+const NOT_A_PAGE = new Set(['brand/partials/footer.html', 'businesses/thanks.html']);
 
 /** Crawl weighting: marketing surfaces lead, legal boilerplate trails. */
 function rank(file) {
   if (file === 'index.html') return { priority: '1.0', changefreq: 'weekly' };
   if (file === 'journal/index.html') return { priority: '0.9', changefreq: 'weekly' };
   if (file.startsWith('apps/')) return { priority: '0.9', changefreq: 'monthly' };
+  if (file === 'businesses/index.html') return { priority: '0.9', changefreq: 'monthly' };
   if (file.startsWith('journal/')) return { priority: '0.8', changefreq: 'monthly' };
   if (['privacy.html', 'terms.html', 'support.html'].includes(file))
     return { priority: '0.3', changefreq: 'yearly' };
