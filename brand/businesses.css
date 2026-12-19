@@ -48,7 +48,7 @@
 .biz-promise h2, .biz-final h2 { margin-bottom: 12px; }
 .biz-promise p, .biz-final p { max-width: 36em; margin-left: auto; margin-right: auto; }
 
-.biz-form { max-width: 640px; margin: 28px auto 0; background: var(--el-paper); border: 1px solid rgba(14,11,20,0.08); border-radius: var(--el-radius-lg); padding: 28px 24px; }
+.biz-form { max-width: 640px; margin: 28px auto 0; background: var(--el-paper); border: 1px solid rgba(14,11,20,0.08); border-radius: var(--el-radius-lg); padding: 28px 24px; text-align: left; }
 .biz-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .biz-form label { display: block; font-weight: 700; font-size: 14px; color: var(--el-ink); margin: 0 0 6px; }
 .biz-form .hint { font-weight: 500; color: var(--el-stone); }
@@ -59,9 +59,10 @@
 }
 .biz-form textarea { min-height: 120px; resize: vertical; }
 .biz-form .field { margin: 0 0 16px; }
-.biz-form .error { color: #9b1c2e; font-size: 13px; min-height: 1.2em; margin: 0 0 4px; }
+.biz-form .error { color: #9b1c2e; font-size: 13px; min-height: 0; margin: 0; }
+.biz-form .error:not(:empty) { margin: 0 0 4px; }
 .biz-form .hp { position: absolute; left: -9999px; height: 0; overflow: hidden; }
-.biz-form .legal { font-size: 14px; color: var(--el-stone); margin: 12px 0 0; }
+.biz-form .legal { font-size: 14px; color: var(--el-stone); margin: 12px 0 0; text-align: left; }
 .biz-form button[type="submit"] { width: 100%; border: 0; cursor: pointer; font: inherit; }
 .biz-status { margin: 12px 0 0; }
 .biz-thanks { display: none; max-width: 640px; margin: 28px auto 0; background: var(--el-cream); border-radius: var(--el-radius-lg); padding: 28px 24px; text-align: center; }

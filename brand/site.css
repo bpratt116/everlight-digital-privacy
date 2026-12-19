@@ -511,6 +511,7 @@ pre code { background: none; padding: 0; font-size: 15px; line-height: 1.7; }
   .article p, .article li { font-size: 17px; }
   /* Doc/legal pages: keep wide tables from breaking the viewport */
   main { padding: 32px 18px 20px; }
+  main table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
 }
 /* Never let anything force a horizontal scroll on the page body */
 html, body { overflow-x: hidden; }
