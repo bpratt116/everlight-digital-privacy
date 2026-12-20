@@ -31,10 +31,19 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Everlight Digital","item":"https://everlight-digital.com/"},{"@type":"ListItem","position":2,"name":"Shepherd","item":"https://everlight-digital.com/apps/shepherd.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Shepherd?","acceptedAnswer":{"@type":"Answer","text":"Shepherd is web software for pastoral care. A church keeps people, prayer requests, visits, follow-up, and care notes in one place. It is a care layer, not a full church management system. Giving and attendance stay in the system you already use for those."}},{"@type":"Question","name":"How much does Shepherd cost?","acceptedAnswer":{"@type":"Answer","text":"Starter is free for up to 50 people in ongoing shepherding. Church is $29 a month or $290 a year for up to 500 people. Advanced is $59 a month or $590 a year for up to 2,000 people. Larger churches can ask for Enterprise. Every plan includes unlimited leaders. Church and Advanced include a 30-day trial with no card."}},{"@type":"Question","name":"Does Shepherd replace Planning Center or Breeze?","acceptedAnswer":{"@type":"Answer","text":"No. Planning Center and Breeze remain a fit for the directory, attendance, giving, and full church management. Shepherd sits beside them for visits, prayer, private notes, flocks, and follow-up. Planning Center sync is one-way into Shepherd, on Church and Advanced only, and it does not write care notes, prayer, or visits back."}},{"@type":"Question","name":"Who can read a pastoral note?","acceptedAnswer":{"@type":"Answer","text":"A note can be shared with the team, private to you, or confidential to clergy. The setting decides who sees it."}},{"@type":"Question","name":"Can I start without Planning Center?","acceptedAnswer":{"@type":"Answer","text":"Yes. Spreadsheet import and typing people by hand work on every plan, including free Starter. Planning Center sync is not on Starter."}},{"@type":"Question","name":"Where do I use Shepherd?","acceptedAnswer":{"@type":"Answer","text":"Shepherd is a website at pastorshepherd.com. There is no separate phone app to install. You sign in from the browser."}}]}]}</script>
 </head>
 <body>
-<header class="site-header"><div class="wrap">
-  <a class="brand" href="/"><img src="/brand/beacon-gradient.svg" alt="Everlight Digital Logo">Everlight Digital</a>
-  <nav><a href="/#apps">Apps</a><a href="/journal/">Journal</a><a href="#faq">FAQ</a></nav>
-</div></header>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/brand/beacon-gradient.svg" alt="Everlight Digital Logo">Everlight Digital</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav">
+      <a href="/">Home</a>
+      <a href="/businesses/">Businesses</a>
+      <a href="/products/">Products</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div>
+</header>
 
 <section class="story-hero"><div class="wrap">
   <img class="icon" src="/assets/apps/shepherd/icon.png" alt="Shepherd app icon">
@@ -145,17 +154,15 @@
       <a href="mailto:brendan@everlight-digital.com">brendan@everlight-digital.com</a>
     </div>
     <div>
-      <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">Apps</strong>
-      <a href="/apps/pilgrim">Pilgrim Bible</a>
-      <a href="/apps/prayerlist">Pilgrim: Prayer List</a>
-      <a href="/apps/chrona">Chrona</a>
-      <a href="/apps/olive">Olive</a>
-      <a href="/apps/regen">Regen</a>
-      <a href="/apps/shepherd">Shepherd</a>
+      <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">Studio</strong>
+      <a href="/businesses/">Businesses</a>
+      <a href="/products/">Products</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a href="/journal/">Journal</a>
     </div>
     <div>
       <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">More</strong>
-      <a href="/journal/">Journal</a>
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
       <a href="/support">Support</a>
@@ -164,5 +171,6 @@
   <p class="legal" style="text-align:center;color:var(--el-stone);padding:0 24px 32px;margin:0">
     &copy; 2026 Everlight Digital. All rights reserved.</p>
 </footer>
+<script src="/brand/nav.js" defer></script>
 </body>
 </html>

@@ -77,24 +77,6 @@
   .biz-hero { padding: 64px 20px 72px; }
   .biz-section { padding: 52px 0; }
 }
-@media (max-width: 640px) {
-  .biz .site-header .wrap {
-    height: auto;
-    min-height: 60px;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    gap: 8px 12px;
-    flex-wrap: wrap;
-  }
-  .biz .site-header a.brand { white-space: nowrap; }
-  .biz .site-header nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-end;
-    gap: 6px 14px;
-  }
-  .biz .site-header nav a { margin-left: 0; }
-}
 @media (prefers-color-scheme: dark) {
   .biz-include article, .biz-price, .biz-form { background: var(--el-graphite); border-color: rgba(255,255,255,0.08); }
   .biz-price .amount, .biz-form label { color: var(--el-cream); }

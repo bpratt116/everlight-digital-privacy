@@ -31,16 +31,21 @@
 <link rel="stylesheet" href="/brand/site.css">
 <link rel="stylesheet" href="/brand/businesses.css">
 <script src="/brand/churches.js" defer></script>
+<script src="/brand/nav.js" defer></script>
 </head>
 <body class="biz">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/"><img src="/brand/beacon-gradient.svg" alt="Everlight Digital Logo">Everlight Digital</a>
-    <nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav">
+      <a href="/">Home</a>
+      <a href="/churches/" aria-current="page">Churches</a>
       <a href="#how">How</a>
+      <a href="/products/">Products</a>
+      <a href="/about/">About</a>
       <a href="#inquiry">Waitlist</a>
-      <a href="/">Studio</a>
     </nav>
   </div>
 </header>
@@ -237,7 +242,10 @@
     </div>
     <div>
       <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">Studio</strong>
-      <a href="/">Apps</a>
+      <a href="/businesses/">Businesses</a>
+      <a href="/products/">Products</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
       <a href="/journal/">Journal</a>
     </div>
     <div>
