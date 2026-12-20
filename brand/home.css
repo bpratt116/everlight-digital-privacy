@@ -71,11 +71,14 @@
 .store:hover { text-decoration:none; background: var(--el-graphite); }
 .more { color: var(--el-graphite); font-weight:600; }
 .lede a { color: var(--el-ink); text-decoration: underline; text-underline-offset: 3px; }
+.services { max-width: 640px; margin: 0 auto; text-align: center; padding: 96px 0 88px; border-top: 1px solid rgba(14,11,20,.06); scroll-margin-top: 60px; }
+.services .soon { color: #5f5965; font-weight: 600; font-size: 15px; }
 .outro { padding: 104px 0 120px; border-top: 1px solid rgba(14,11,20,.06); }
 
 @media (max-width: 540px) {
   .intro { padding: 72px 0 48px; }
   .app-sec { padding: 64px 0 72px; }
+  .services { padding: 64px 0 56px; }
   .phone { margin-bottom: 44px; border-radius: 40px; }
   .phone__screen { border-radius: 31px; }
   .play { width: 68px; height: 68px; }
