@@ -4,7 +4,24 @@
 set -uo pipefail
 cd "$(dirname "$0")/.." || exit 1
 
-pages=$(find index.html apps journal -name '*.html' 2>/dev/null)
+pages=$(find index.html apps journal about products contact businesses -name '*.html' 2>/dev/null)
+
+resolve() {
+  local fspath="$1"
+  if [ -d "$fspath" ]; then
+    fspath="${fspath%/}/index.html"
+  fi
+  if [ -e "$fspath" ]; then
+    printf '%s\n' "$fspath"
+    return 0
+  fi
+  # Netlify pretty URLs: /privacy -> privacy.html, /apps/pilgrim -> apps/pilgrim.html
+  if [ -e "${fspath}.html" ]; then
+    printf '%s\n' "${fspath}.html"
+    return 0
+  fi
+  return 1
+}
 
 : > /tmp/el_linkcheck_fail
 for p in $pages; do
@@ -12,8 +29,9 @@ for p in $pages; do
     case "$target" in http*|mailto:*|\#*|tel:*) continue ;; esac
     clean="${target%%\#*}"; clean="${clean%%\?*}"; [ -z "$clean" ] && continue
     if [ "${clean:0:1}" = "/" ]; then fspath=".${clean}"; else fspath="$(dirname "$p")/${clean}"; fi
-    [ -d "$fspath" ] && fspath="${fspath%/}/index.html"
-    [ ! -e "$fspath" ] && echo "BROKEN LINK  $p  ->  $target" | tee -a /tmp/el_linkcheck_fail
+    if ! resolve "$fspath" >/dev/null; then
+      echo "BROKEN LINK  $p  ->  $target" | tee -a /tmp/el_linkcheck_fail
+    fi
   done
 done
 grep -rniE 'clarity' $pages | tee -a /tmp/el_linkcheck_fail

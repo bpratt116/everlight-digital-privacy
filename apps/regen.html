@@ -32,10 +32,19 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Everlight Digital","item":"https://everlight-digital.com/"},{"@type":"ListItem","position":2,"name":"Regen","item":"https://everlight-digital.com/apps/regen.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Regen?","acceptedAnswer":{"@type":"Answer","text":"Regen is a recovery app for iPhone and Apple Watch. Each morning it reads HRV, resting heart rate, and sleep from Apple Health and gives a 0 to 100 recovery score, a call to push, go moderate, recover, or rest, and one line on which number moved it."}},{"@type":"Question","name":"Do I need a Whoop or an Oura ring?","acceptedAnswer":{"@type":"Answer","text":"No. Regen uses Apple Health. If your Apple Watch, or another device that writes to Apple Health, already records HRV, resting heart rate, sleep, and workouts, Regen can read those. You do not buy a separate band."}},{"@type":"Question","name":"What is free, and what are Base and Elite?","acceptedAnswer":{"@type":"Answer","text":"The daily score, the training call, the one-line why, a session suggestion, GPS tracking with routes and splits, and personal records are free. Base is $2.99 a month or $23.99 a year and adds run-and-lift session guidance and longer trends. Elite is $7.99 a month or $59.99 a year and adds a coach you can ask questions."}},{"@type":"Question","name":"Do I need an account?","acceptedAnswer":{"@type":"Answer","text":"Yes. Regen uses Sign in with Apple, or email and a password, so the derived scores can sync between iPhone and Apple Watch and survive a reinstall."}},{"@type":"Question","name":"Does Regen upload my Apple Health samples?","acceptedAnswer":{"@type":"Answer","text":"Raw HealthKit samples are read on the phone and are not uploaded. Daily summaries Regen derives, such as HRV, resting heart rate, and sleep duration, plus workouts, check-ins, and goals, sync to your private account so they are on the devices you sign in on. Regen has no ads and does not sell data."}},{"@type":"Question","name":"When does the recovery score start?","acceptedAnswer":{"@type":"Answer","text":"Regen needs at least 7 days of data before it will score, and about two weeks before the score settles against your own baseline. A single morning number is compared with your trend, not with someone else's chart."}}]}]}</script>
 </head>
 <body>
-<header class="site-header"><div class="wrap">
-  <a class="brand" href="/"><img src="/brand/beacon-gradient.svg" alt="Everlight Digital Logo">Everlight Digital</a>
-  <nav><a href="/#apps">Apps</a><a href="/journal/">Journal</a><a href="#faq">FAQ</a></nav>
-</div></header>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/brand/beacon-gradient.svg" alt="Everlight Digital Logo">Everlight Digital</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav">
+      <a href="/">Home</a>
+      <a href="/businesses/">Businesses</a>
+      <a href="/products/">Products</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div>
+</header>
 
 <section class="story-hero"><div class="wrap">
   <img class="icon" src="/assets/apps/regen/icon.png" alt="Regen app icon">
@@ -143,17 +152,15 @@
       <a href="mailto:brendan@everlight-digital.com">brendan@everlight-digital.com</a>
     </div>
     <div>
-      <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">Apps</strong>
-      <a href="/apps/pilgrim">Pilgrim Bible</a>
-      <a href="/apps/prayerlist">Pilgrim: Prayer List</a>
-      <a href="/apps/chrona">Chrona</a>
-      <a href="/apps/olive">Olive</a>
-      <a href="/apps/regen">Regen</a>
-      <a href="/apps/shepherd">Shepherd</a>
+      <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">Studio</strong>
+      <a href="/businesses/">Businesses</a>
+      <a href="/products/">Products</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a href="/journal/">Journal</a>
     </div>
     <div>
       <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">More</strong>
-      <a href="/journal/">Journal</a>
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
       <a href="/support">Support</a>
@@ -162,5 +169,6 @@
   <p class="legal" style="text-align:center;color:var(--el-stone);padding:0 24px 32px;margin:0">
     &copy; 2026 Everlight Digital. All rights reserved.</p>
 </footer>
+<script src="/brand/nav.js" defer></script>
 </body>
 </html>

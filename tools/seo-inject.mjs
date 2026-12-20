@@ -97,6 +97,7 @@ function dateModified(file) {
 function classify(file) {
   if (file === 'index.html') return 'home';
   if (file.startsWith('apps/')) return 'app';
+  if (file.startsWith('products/') && file !== 'products/index.html') return 'app';
   if (file === 'journal/index.html') return 'journal-index';
   if (file.startsWith('journal/')) return 'article';
   return 'utility';
@@ -231,6 +232,36 @@ const APPS = {
       { '@type': 'Offer', price: '39.99', priceCurrency: 'USD', description: 'Plus yearly' },
     ],
   },
+};
+
+for (const [product, app] of Object.entries({
+  'products/pilgrim/index.html': 'apps/pilgrim.html',
+  'products/prayerlist/index.html': 'apps/prayerlist.html',
+  'products/regen/index.html': 'apps/regen.html',
+  'products/shepherd/index.html': 'apps/shepherd.html',
+  'products/chrona/index.html': 'apps/chrona.html',
+  'products/olive/index.html': 'apps/olive.html',
+})) {
+  APPS[product] = APPS[app];
+}
+
+APPS['products/margin/index.html'] = {
+  name: 'Margin',
+  os: 'iOS',
+  category: 'LifestyleApplication',
+  url: 'https://apps.apple.com/us/app/margin-podcast-player/id6834841970',
+  featureList: [
+    'Inbox for new episodes',
+    'Multiple queues',
+    'Chapters and transcripts',
+    'Listening stats',
+    'No account, no ads, no tracking',
+  ],
+  offers: [
+    { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free to use' },
+    { '@type': 'Offer', price: '1.99', priceCurrency: 'USD', description: 'Margin Plus monthly' },
+    { '@type': 'Offer', price: '19.99', priceCurrency: 'USD', description: 'Margin Plus yearly' },
+  ],
 };
 
 function jsonLd(file, kind, title, desc) {

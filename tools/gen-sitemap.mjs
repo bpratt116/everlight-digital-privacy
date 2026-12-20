@@ -24,6 +24,9 @@ function rank(file) {
   if (file === 'index.html') return { priority: '1.0', changefreq: 'weekly' };
   if (file === 'journal/index.html') return { priority: '0.9', changefreq: 'weekly' };
   if (file.startsWith('apps/')) return { priority: '0.9', changefreq: 'monthly' };
+  if (file === 'products/index.html' || file.startsWith('products/')) return { priority: '0.9', changefreq: 'monthly' };
+  if (file === 'about/index.html' || file.startsWith('about/')) return { priority: '0.8', changefreq: 'monthly' };
+  if (file === 'contact/index.html') return { priority: '0.7', changefreq: 'monthly' };
   if (file === 'businesses/index.html') return { priority: '0.9', changefreq: 'monthly' };
   if (file.startsWith('journal/')) return { priority: '0.8', changefreq: 'monthly' };
   if (['privacy.html', 'terms.html', 'support.html'].includes(file))

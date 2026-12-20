@@ -32,10 +32,19 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Everlight Digital","item":"https://everlight-digital.com/"},{"@type":"ListItem","position":2,"name":"Chrona","item":"https://everlight-digital.com/apps/chrona.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Chrona?","acceptedAnswer":{"@type":"Answer","text":"Chrona is a calendar app for iPhone, iPad, and Mac. You type a sentence such as a weekday standup with a time and an alert, and Chrona turns it into a real event on the calendars already on your device."}},{"@type":"Question","name":"Do I need a Chrona account?","acceptedAnswer":{"@type":"Answer","text":"No. Chrona has no accounts and no login. Events stay in the calendars you already use, such as iCloud, Google, or Exchange. Tasks sync through your own iCloud account. Everlight does not hold your schedule."}},{"@type":"Question","name":"Does Chrona replace Apple Calendar?","acceptedAnswer":{"@type":"Answer","text":"It reads and writes the same calendars, so you can use both. An event you create in Chrona shows up in Apple Calendar, and the other way around."}},{"@type":"Question","name":"What is free, and what is Chrona Pro?","acceptedAnswer":{"@type":"Answer","text":"The calendar, natural-language Quick Add, Calendar Sets, and iCloud sync are free. Chrona Pro unlocks tasks (projects, tags, checklists, and deadlines), time blocking and Plan My Day, habits, attachments, and a 10-day forecast on your schedule. Pro is monthly, yearly, or a one-time lifetime purchase."}},{"@type":"Question","name":"What can I type into Quick Add?","acceptedAnswer":{"@type":"Answer","text":"Dates, times, ranges, durations, repeats, alerts, locations, and which calendar to save to. Chrona previews the event as you type. The full phrase list is in the Chrona syntax reference."}},{"@type":"Question","name":"Does Chrona work on iPad and Mac?","acceptedAnswer":{"@type":"Answer","text":"Yes. Chrona is on iPhone, iPad, and Mac. The Mac app has keyboard shortcuts and a menu-bar item."}}]}]}</script>
 </head>
 <body>
-<header class="site-header"><div class="wrap">
-  <a class="brand" href="/"><img src="/brand/beacon-gradient.svg" alt="Everlight Digital Logo">Everlight Digital</a>
-  <nav><a href="/#apps">Apps</a><a href="/journal/">Journal</a><a href="#faq">FAQ</a></nav>
-</div></header>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/brand/beacon-gradient.svg" alt="Everlight Digital Logo">Everlight Digital</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav">
+      <a href="/">Home</a>
+      <a href="/businesses/">Businesses</a>
+      <a href="/products/">Products</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div>
+</header>
 
 <section class="story-hero"><div class="wrap">
   <img class="icon" src="/assets/apps/chrona/icon.png" alt="Chrona calendar app icon">
@@ -151,15 +160,15 @@
       <a href="mailto:brendan@everlight-digital.com">brendan@everlight-digital.com</a>
     </div>
     <div>
-      <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">Apps</strong>
-      <a href="/apps/pilgrim">Pilgrim Bible</a>
-      <a href="/apps/prayerlist">Pilgrim: Prayer List</a>
-      <a href="/apps/chrona">Chrona</a>
-      <a href="/apps/shepherd">Shepherd</a>
+      <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">Studio</strong>
+      <a href="/businesses/">Businesses</a>
+      <a href="/products/">Products</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a href="/journal/">Journal</a>
     </div>
     <div>
       <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">More</strong>
-      <a href="/journal/">Journal</a>
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
       <a href="/support">Support</a>
@@ -168,5 +177,6 @@
   <p class="legal" style="text-align:center;color:var(--el-stone);padding:0 24px 32px;margin:0">
     &copy; 2026 Everlight Digital. All rights reserved.</p>
 </footer>
+<script src="/brand/nav.js" defer></script>
 </body>
 </html>

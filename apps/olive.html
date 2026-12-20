@@ -32,10 +32,19 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Everlight Digital","item":"https://everlight-digital.com/"},{"@type":"ListItem","position":2,"name":"Olive","item":"https://everlight-digital.com/apps/olive.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Olive?","acceptedAnswer":{"@type":"Answer","text":"Olive is an iPhone and iPad app for the household week: dinners, a grocery list, a calendar, portion scaling, and Kid Mode chores and rewards."}},{"@type":"Question","name":"Is Olive free?","acceptedAnswer":{"@type":"Answer","text":"Planning dinners, the grocery list, the calendar, the household profile, portion scaling, and Kid Mode chores and rewards are free. Olive Plus is $4.99 a month or $39.99 a year. Plus adds Ask Olive, Smart Weekly Review, Smart Grocery Auto-Build, AI dinner suggestions, and the parent Approval Queue. Each AI feature gives a free account a couple of tries first."}},{"@type":"Question","name":"Can two people edit the same Olive household?","acceptedAnswer":{"@type":"Answer","text":"No. Olive does not add a second person as an editor. You can send a read-only web link for the grocery list, this week's dinners, the week's calendar, or a combination. The other person does not need the app or an account, and they cannot change anything."}},{"@type":"Question","name":"Does a shared Olive link keep updating?","acceptedAnswer":{"@type":"Answer","text":"No. Each link is a snapshot from the moment you create it. Checked-off grocery items, notes, Kid Mode, and email addresses are left out. The default expiry is the coming Sunday night. You can choose 2 weeks or 30 days. 30 days is the longest."}},{"@type":"Question","name":"How does portion scaling work?","acceptedAnswer":{"@type":"Answer","text":"Under Who you're cooking for, each person gets a half, full, or extra portion, and you can mark nights they are away. When a dinner comes from a recipe, Olive rescales the ingredient amounts to the plates you need. The original recipe is not rewritten."}},{"@type":"Question","name":"Does Olive use my data to train AI?","acceptedAnswer":{"@type":"Answer","text":"No. Olive does not sell household data and does not train AI models on it. When you use an AI feature, the text you sent is processed to answer that request."}}]}]}</script>
 </head>
 <body>
-<header class="site-header"><div class="wrap">
-  <a class="brand" href="/"><img src="/brand/beacon-gradient.svg" alt="Everlight Digital Logo">Everlight Digital</a>
-  <nav><a href="/#apps">Apps</a><a href="/journal/">Journal</a><a href="#faq">FAQ</a></nav>
-</div></header>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/brand/beacon-gradient.svg" alt="Everlight Digital Logo">Everlight Digital</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav">
+      <a href="/">Home</a>
+      <a href="/businesses/">Businesses</a>
+      <a href="/products/">Products</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div>
+</header>
 
 <section class="story-hero"><div class="wrap">
   <img class="icon" src="/assets/apps/olive/icon.png" alt="Olive app icon">
@@ -131,17 +140,15 @@
       <a href="mailto:brendan@everlight-digital.com">brendan@everlight-digital.com</a>
     </div>
     <div>
-      <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">Apps</strong>
-      <a href="/apps/pilgrim">Pilgrim Bible</a>
-      <a href="/apps/prayerlist">Pilgrim: Prayer List</a>
-      <a href="/apps/chrona">Chrona</a>
-      <a href="/apps/olive">Olive</a>
-      <a href="/apps/regen">Regen</a>
-      <a href="/apps/shepherd">Shepherd</a>
+      <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">Studio</strong>
+      <a href="/businesses/">Businesses</a>
+      <a href="/products/">Products</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a href="/journal/">Journal</a>
     </div>
     <div>
       <strong style="font-size:13px;letter-spacing:.06em;text-transform:uppercase">More</strong>
-      <a href="/journal/">Journal</a>
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
       <a href="/support">Support</a>
@@ -150,5 +157,6 @@
   <p class="legal" style="text-align:center;color:var(--el-stone);padding:0 24px 32px;margin:0">
     &copy; 2026 Everlight Digital. All rights reserved.</p>
 </footer>
+<script src="/brand/nav.js" defer></script>
 </body>
 </html>
