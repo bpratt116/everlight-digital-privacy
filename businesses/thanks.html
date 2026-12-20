@@ -31,9 +31,14 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="/"><img src="/brand/beacon-gradient.svg" alt="Everlight Digital Logo">Everlight Digital</a>
-    <nav>
-      <a href="/businesses">Businesses</a>
-      <a href="/">Studio</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav">
+      <a href="/">Home</a>
+      <a href="/businesses/" aria-current="page">Businesses</a>
+      <a href="/businesses/#pricing">Pricing</a>
+      <a href="/products/">Products</a>
+      <a href="/about/">About</a>
+      <a href="/businesses/#inquiry">Contact</a>
     </nav>
   </div>
 </header>
@@ -46,5 +51,6 @@
     </div>
   </section>
 </main>
+<script src="/brand/nav.js" defer></script>
 </body>
 </html>

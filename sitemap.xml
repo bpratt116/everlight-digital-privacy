@@ -1,56 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://everlight-digital.com/about/how-we-work/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/about/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/about/story/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://everlight-digital.com/apps/chrona.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/apps/olive.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/apps/pilgrim.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/apps/prayerlist.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/apps/regen.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/apps/shepherd.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/brendanos/data-deletion.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/brendanos/privacy.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/businesses/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -128,253 +146,259 @@
   </url>
   <url>
     <loc>https://everlight-digital.com/chrona/privacy.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/chrona/support.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/clarity/privacy.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/clarity/support.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
+    <loc>https://everlight-digital.com/contact/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://everlight-digital.com/halcyon/privacy.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/halcyon/support.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/best-bible-apps.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/best-calendar-apps-iphone.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/best-family-organizer-apps.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/best-pastoral-care-software.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/best-podcast-apps-iphone.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/best-prayer-list-apps.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/best-recovery-hrv-apps-apple-watch.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/building-shepherd.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/christian-daily-prayer-app-finding-rhythm.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/chrona-natural-language-calendar.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/how-to-organize-pastoral-care-in-a-growing-church.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/olive-family-on-one-page.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/olive-meal-planning.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/olive-mental-load.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/pilgrim-building-a-prayer-list.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/pilgrim-choosing-a-bible-translation.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/pilgrim-no-guilt.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/pilgrim-praying-for-others.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/pilgrim-scripture-journaling.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/pilgrim-sticking-with-a-reading-plan.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/regen-catching-overtraining-early.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/regen-hrv-for-athletes.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/regen-recovery-scores-explained.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/regen-rest-days.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/shepherd-church-software-vs-crm.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/shepherd-consistent-congregation-contact.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/shepherd-pastoral-care-without-a-spreadsheet.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/shepherd-pastoral-note-privacy.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/six-apps-in-a-year.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/software-you-can-finish.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/uncap-voice-to-text-without-the-cloud.html</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/journal/why-honest-software.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/liftpad/privacy.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/liftpad/support.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -410,25 +434,25 @@
   </url>
   <url>
     <loc>https://everlight-digital.com/margin/privacy.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/margin/support.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/olive/privacy.html</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/olive/support.html</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -446,133 +470,241 @@
   </url>
   <url>
     <loc>https://everlight-digital.com/persue-bible/privacy.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/persue-bible/support.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/persue-prayer/privacy.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/persue-prayer/support.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/pilgrim/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/pilgrim/privacy.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/pilgrim/support.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/prayerlist/privacy.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/prayerlist/support.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/privacy.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://everlight-digital.com/products/chrona/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/halcyon/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/liftpad/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/linger/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/margin/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/olive/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/pasture/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/persue-bible/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/persue-prayer/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/pilgrim/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/prayerlist/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/regen/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/scorekeep/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/shepherd/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/tally/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/uncap/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/products/wordfind/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://everlight-digital.com/regen/privacy.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/regen/support.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/scorekeep/privacy.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/scorekeep/support.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/support.html</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/tally/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/terms.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/uncap/</loc>
-    <lastmod>2026-09-11</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/uncap/privacy.html</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/uncap/support.html</loc>
-    <lastmod>2026-09-11</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/wordfind/privacy.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/wordfind/support.html</loc>
-    <lastmod>2026-07-25</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
