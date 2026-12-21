@@ -2,6 +2,14 @@
   var form = document.getElementById('inquiry-form');
   if (!form) return;
 
+  document.querySelectorAll('a[data-request-type]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      var type = document.getElementById('inq-type');
+      var value = link.getAttribute('data-request-type');
+      if (type && value) type.value = value;
+    });
+  });
+
   var thanks = document.getElementById('inquiry-thanks');
   var fallback = document.getElementById('inquiry-fallback');
   var status = document.getElementById('inquiry-status');
