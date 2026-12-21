@@ -391,28 +391,18 @@ function jsonLd(file, kind, title, desc) {
   }
 
   if (kind === 'businesses') {
-    const areaServed = [
-      { '@type': 'City', name: 'Quincy', containedInPlace: { '@type': 'State', name: 'Illinois' } },
-      { '@type': 'AdministrativeArea', name: 'West Central Illinois' },
-      { '@type': 'Country', name: 'United States' },
-    ];
+    const areaServed = { '@type': 'Country', name: 'United States' };
     return [
       {
-        '@type': ['ProfessionalService', 'LocalBusiness'],
+        '@type': 'ProfessionalService',
         '@id': `${ORIGIN}/#org`,
         name: SITE_NAME,
         url: `${ORIGIN}/`,
         email: 'brendan@everlight-digital.com',
         logo: `${ORIGIN}/brand/lockup-light.svg`,
         description:
-          'Small business websites and monthly care from Quincy, Illinois, for local shops and remote US businesses.',
+          'Small business websites and monthly care for remote US businesses.',
         areaServed,
-        address: {
-          '@type': 'PostalAddress',
-          addressLocality: 'Quincy',
-          addressRegion: 'IL',
-          addressCountry: 'US',
-        },
       },
       {
         '@type': 'Service',
