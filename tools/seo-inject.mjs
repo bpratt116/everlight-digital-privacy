@@ -45,8 +45,15 @@ const files = globSync('**/*.html', { cwd: ROOT })
   .filter((f) => !NOT_A_PAGE.has(f))
   .sort();
 
+const unescapeHtml = (s) =>
+  String(s)
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"');
+
 const esc = (s) =>
-  String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  unescapeHtml(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 /** "journal/foo.html" -> "/journal/foo.html"; index files -> directory URL. */
 function urlFor(file) {
@@ -96,12 +103,33 @@ function dateModified(file) {
 
 function classify(file) {
   if (file === 'index.html') return 'home';
+  if (file === 'businesses/index.html') return 'businesses';
+  if (file === 'products/index.html') return 'products-index';
+  if (file === 'about/index.html') return 'about';
+  if (file === 'about/story/index.html') return 'about-story';
+  if (file === 'about/how-we-work/index.html') return 'about-how';
   if (file.startsWith('apps/')) return 'app';
   if (file.startsWith('products/') && file !== 'products/index.html') return 'app';
   if (file === 'journal/index.html') return 'journal-index';
   if (file.startsWith('journal/')) return 'article';
   return 'utility';
 }
+
+/** Legacy marketing URLs that now canonicalize to /products/<app>/. */
+const CANONICAL_OVERRIDE = {
+  'apps/chrona.html': `${ORIGIN}/products/chrona/`,
+  'apps/olive.html': `${ORIGIN}/products/olive/`,
+  'apps/pilgrim.html': `${ORIGIN}/products/pilgrim/`,
+  'apps/prayerlist.html': `${ORIGIN}/products/prayerlist/`,
+  'apps/regen.html': `${ORIGIN}/products/regen/`,
+  'apps/shepherd.html': `${ORIGIN}/products/shepherd/`,
+  'pilgrim/index.html': `${ORIGIN}/products/pilgrim/`,
+  'uncap/index.html': `${ORIGIN}/products/uncap/`,
+  'linger/index.html': `${ORIGIN}/products/linger/`,
+  'tally/index.html': `${ORIGIN}/products/tally/`,
+};
+
+const NOINDEX_FOLLOW = new Set(Object.keys(CANONICAL_OVERRIDE));
 
 /** App story pages -> the thing they're selling. */
 const APPS = {
@@ -264,6 +292,78 @@ APPS['products/margin/index.html'] = {
   ],
 };
 
+APPS['products/scorekeep/index.html'] = {
+  name: 'Scorekeep',
+  os: 'iOS',
+  category: 'GameApplication',
+  url: `${ORIGIN}/products/scorekeep/`,
+  featureList: [
+    'Real scoring rules for card, dice, and backyard games',
+    'Freeform and Win Tracker stay free',
+    'No ads and no account',
+    'iCloud sync between iPhone and iPad',
+    'Scorekeep Plus lifetime unlock',
+  ],
+  offers: [
+    { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free to download' },
+    { '@type': 'Offer', price: '19.99', priceCurrency: 'USD', description: 'Scorekeep Plus lifetime' },
+  ],
+};
+
+APPS['products/uncap/index.html'] = {
+  name: 'Uncap',
+  os: 'macOS',
+  category: 'ProductivityApplication',
+  url: 'https://everlight.gumroad.com/l/uncap',
+  featureList: [
+    'Push to talk dictation',
+    'On-device recognition and cleanup',
+    'Speaking styles',
+    'Custom words',
+    'One purchase, no subscription',
+  ],
+  screenshot: [
+    'https://everlight-digital.com/assets/apps/uncap/shot-1.png',
+    'https://everlight-digital.com/assets/apps/uncap/shot-2.png',
+  ],
+  offers: [
+    { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free for the first 50 dictations' },
+    { '@type': 'Offer', price: '39.99', priceCurrency: 'USD', description: 'One purchase' },
+  ],
+};
+
+const PRODUCT_LIST = [
+  { name: 'Pastor Shepherd', url: `${ORIGIN}/products/shepherd/` },
+  { name: 'Margin', url: `${ORIGIN}/products/margin/` },
+  { name: 'Pilgrim Bible', url: `${ORIGIN}/products/pilgrim/` },
+  { name: 'Pilgrim: Prayer List', url: `${ORIGIN}/products/prayerlist/` },
+  { name: 'Olive', url: `${ORIGIN}/products/olive/` },
+  { name: 'Chrona', url: `${ORIGIN}/products/chrona/` },
+  { name: 'Regen', url: `${ORIGIN}/products/regen/` },
+  { name: 'Uncap', url: `${ORIGIN}/products/uncap/` },
+  { name: 'Scorekeep', url: `${ORIGIN}/products/scorekeep/` },
+  { name: 'Linger', url: `${ORIGIN}/products/linger/` },
+  { name: 'Tally', url: `${ORIGIN}/products/tally/` },
+  { name: 'Halcyon', url: `${ORIGIN}/products/halcyon/` },
+  { name: 'Liftpad', url: `${ORIGIN}/products/liftpad/` },
+  { name: 'WordFind', url: `${ORIGIN}/products/wordfind/` },
+  { name: 'Persue Bible', url: `${ORIGIN}/products/persue-bible/` },
+  { name: 'Persue Prayer', url: `${ORIGIN}/products/persue-prayer/` },
+  { name: 'Pasture', url: `${ORIGIN}/products/pasture/` },
+];
+
+function breadcrumb(items) {
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((item, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: item.name,
+      item: item.url,
+    })),
+  };
+}
+
 function jsonLd(file, kind, title, desc) {
   const url = urlFor(file);
   const org = {
@@ -273,7 +373,8 @@ function jsonLd(file, kind, title, desc) {
     url: `${ORIGIN}/`,
     logo: `${ORIGIN}/brand/lockup-light.svg`,
     email: 'brendan@everlight-digital.com',
-    description: 'A husband and wife team building digital tools for what matters most.',
+    description:
+      'Everlight Digital builds small business websites with monthly care and practical digital products for faith, family, and everyday work.',
   };
 
   if (kind === 'home') {
@@ -286,6 +387,174 @@ function jsonLd(file, kind, title, desc) {
         url: `${ORIGIN}/`,
         publisher: { '@id': `${ORIGIN}/#org` },
       },
+    ];
+  }
+
+  if (kind === 'businesses') {
+    const areaServed = { '@type': 'Country', name: 'United States' };
+    return [
+      {
+        '@type': 'ProfessionalService',
+        '@id': `${ORIGIN}/#org`,
+        name: SITE_NAME,
+        url: `${ORIGIN}/`,
+        email: 'brendan@everlight-digital.com',
+        logo: `${ORIGIN}/brand/lockup-light.svg`,
+        description:
+          'Small business websites and monthly care for remote US businesses.',
+        areaServed,
+      },
+      {
+        '@type': 'Service',
+        name: 'Small business websites and monthly care',
+        url,
+        provider: { '@id': `${ORIGIN}/#org` },
+        areaServed,
+        offers: [
+          {
+            '@type': 'Offer',
+            name: 'Website + Care',
+            price: '149',
+            priceCurrency: 'USD',
+            description: '$0 setup, then $149 a month. 6-month minimum, then month to month.',
+          },
+          {
+            '@type': 'Offer',
+            name: 'Website + Care + Social',
+            price: '298',
+            priceCurrency: 'USD',
+            description: '$0 setup, then $298 a month. 6-month minimum, then month to month.',
+          },
+          {
+            '@type': 'Offer',
+            name: 'Care only',
+            price: '79',
+            priceCurrency: 'USD',
+            description: '$79 a month, no setup fee. Month to month.',
+          },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'Do I have to pay to see the preview?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: "No. The preview is free, and there's no obligation to go ahead.",
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Who owns the website?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: "You own your domain and your content. If you ever leave, we'll hand your content over.",
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'How fast do you make updates?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: "Send us a note and we'll reply within 2 business days. Most small updates are quick after that.",
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Do I need to write everything?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: "No. We'll start from what you already have, like your current site, menus, or social pages, and you can correct anything.",
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is there a setup fee?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'No. Website plans start with $0 setup.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is there a contract?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: "Website plans have a 6-month minimum. If you cancel before those 6 months are complete, the remaining monthly balance for the minimum is due. After that, they continue month to month, and you can cancel with 30 days' notice. Care only is month to month from the start.",
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'What if I need an online store or booking?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: "That's outside the standard package. Tell us what you need and we'll let you know if we can help and what it would cost.",
+            },
+          },
+        ],
+      },
+      breadcrumb([
+        { name: 'Home', url: `${ORIGIN}/` },
+        { name: 'Businesses', url: `${ORIGIN}/businesses/` },
+      ]),
+    ];
+  }
+
+  if (kind === 'products-index') {
+    return [
+      breadcrumb([
+        { name: 'Home', url: `${ORIGIN}/` },
+        { name: 'Products', url: `${ORIGIN}/products/` },
+      ]),
+      {
+        '@type': 'ItemList',
+        name: 'Everlight Digital products',
+        numberOfItems: PRODUCT_LIST.length,
+        itemListElement: PRODUCT_LIST.map((product, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: product.name,
+          url: product.url,
+        })),
+      },
+    ];
+  }
+
+  if (kind === 'about') {
+    return [
+      {
+        '@type': 'AboutPage',
+        name: title,
+        description: desc,
+        url,
+        mainEntity: { '@id': `${ORIGIN}/#org` },
+      },
+      breadcrumb([
+        { name: 'Home', url: `${ORIGIN}/` },
+        { name: 'About', url: `${ORIGIN}/about/` },
+      ]),
+    ];
+  }
+
+  if (kind === 'about-story') {
+    return [
+      breadcrumb([
+        { name: 'Home', url: `${ORIGIN}/` },
+        { name: 'About', url: `${ORIGIN}/about/` },
+        { name: 'Our story', url: `${ORIGIN}/about/story/` },
+      ]),
+    ];
+  }
+
+  if (kind === 'about-how') {
+    return [
+      breadcrumb([
+        { name: 'Home', url: `${ORIGIN}/` },
+        { name: 'About', url: `${ORIGIN}/about/` },
+        { name: 'How we work', url: `${ORIGIN}/about/how-we-work/` },
+      ]),
     ];
   }
 
@@ -339,7 +608,12 @@ function buildBlock(file, html) {
     'Digital tools for what matters most.';
 
   const ogType = kind === 'article' ? 'article' : 'website';
-  const lines = [START, `<link rel="canonical" href="${url}">`];
+  const canonical = CANONICAL_OVERRIDE[file] || url;
+  const lines = [START, `<link rel="canonical" href="${canonical}">`];
+
+  if (NOINDEX_FOLLOW.has(file)) {
+    lines.push('<meta name="robots" content="noindex, follow">');
+  }
 
   if (kind === 'home' && GSC_VERIFICATION) {
     lines.push(`<meta name="google-site-verification" content="${esc(GSC_VERIFICATION)}">`);
@@ -350,7 +624,7 @@ function buildBlock(file, html) {
   if (!/og:title/.test(html)) lines.push(`<meta property="og:title" content="${esc(title)}">`);
   if (!/og:description/.test(html)) lines.push(`<meta property="og:description" content="${esc(desc)}">`);
   if (!/og:type/.test(html)) lines.push(`<meta property="og:type" content="${ogType}">`);
-  if (!/og:url/.test(html)) lines.push(`<meta property="og:url" content="${url}">`);
+  if (!/og:url/.test(html)) lines.push(`<meta property="og:url" content="${canonical}">`);
 
   lines.push(
     `<meta property="og:site_name" content="${SITE_NAME}">`,

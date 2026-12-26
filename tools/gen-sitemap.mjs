@@ -17,7 +17,21 @@ const CHECK = process.argv.includes('--check');
 const ROOT = path.resolve(import.meta.dirname, '..');
 const OUT = path.join(ROOT, 'sitemap.xml');
 
-const NOT_A_PAGE = new Set(['brand/partials/footer.html', 'businesses/thanks.html']);
+const NOT_A_PAGE = new Set([
+  'brand/partials/footer.html',
+  'businesses/thanks.html',
+  // Legacy duplicates now 301 or canonicalized to /products/<app>/.
+  'apps/chrona.html',
+  'apps/olive.html',
+  'apps/pilgrim.html',
+  'apps/prayerlist.html',
+  'apps/regen.html',
+  'apps/shepherd.html',
+  'pilgrim/index.html',
+  'uncap/index.html',
+  'linger/index.html',
+  'tally/index.html',
+]);
 
 /** Crawl weighting: marketing surfaces lead, legal boilerplate trails. */
 function rank(file) {
