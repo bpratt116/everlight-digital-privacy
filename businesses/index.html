@@ -54,7 +54,7 @@
   <h1 id="hero-h">A website for your business that stays up to date.</h1>
   <p class="sub">We build clean, simple websites for small businesses, then take care of them every month. You run your business. We keep your website current.</p>
   <div class="biz-hero__cta">
-    <a class="btn btn--primary" href="#inquiry">See a free preview of your new site</a>
+    <a class="btn btn--primary" href="#inquiry" data-request-type="Free preview">See a free preview of your new site</a>
     <a class="btn btn--ghost" href="#pricing">See pricing</a>
   </div>
   <p class="from">From Everlight Digital, a small studio in Illinois.</p>
@@ -112,20 +112,20 @@
         <p class="amount">$0 setup, then $149 a month</p>
         <p>Your new website, plus monthly care.</p>
         <p class="term">6-month minimum, then month to month. If you cancel before the 6 months are complete, the remaining monthly balance for that minimum is due.</p>
-        <a class="btn btn--onlight" href="#inquiry">Get a free preview</a>
+        <a class="btn btn--onlight" href="#inquiry" data-request-type="Free preview">Get a free preview</a>
       </article>
       <article class="biz-price">
         <h3>Website + Care + Social</h3>
         <p class="amount">$0 setup, then $298 a month</p>
         <p>Everything in Website + Care, plus drafted social posts you approve, for $149 a month more.</p>
         <p class="term">6-month minimum, then month to month. If you cancel before the 6 months are complete, the remaining monthly balance for that minimum is due.</p>
-        <a class="btn btn--onlight" href="#inquiry">Get a free preview</a>
+        <a class="btn btn--onlight" href="#inquiry" data-request-type="Free preview">Get a free preview</a>
       </article>
       <article class="biz-price">
         <h3>Care only</h3>
         <p class="amount">$79 a month, no setup fee</p>
         <p>Already have a site you like? We'll host it, update it, and keep an eye on it. Month to month.</p>
-        <a class="btn btn--onlight" href="#inquiry">Ask about care only</a>
+        <a class="btn btn--onlight" href="#inquiry" data-request-type="Care only">Ask about care only</a>
       </article>
     </div>
     <p class="biz-fine">Website plans have a 6-month minimum, then continue month to month. If you cancel a website plan before the 6-month minimum ends, the remaining months of that minimum are due. After the minimum, cancel with 30 days' notice. Care only is month to month. Your domain and content belong to you.</p>
@@ -226,8 +226,8 @@
         </div>
       </div>
       <div class="field">
-        <label for="inq-website">Current website <span class="hint">(optional)</span></label>
-        <input id="inq-website" name="website" type="url" inputmode="url" placeholder="https://" autocomplete="url">
+        <label for="inq-website">Current website or Facebook page (optional)</label>
+        <input id="inq-website" name="website" type="text" inputmode="url" placeholder="yourbusiness.com or facebook.com/yourbusiness" autocomplete="url">
       </div>
       <div class="field">
         <label for="inq-type">Request type</label>
@@ -239,7 +239,7 @@
       </div>
       <div class="field">
         <label for="inq-message">Message</label>
-        <textarea id="inq-message" name="message" required></textarea>
+        <textarea id="inq-message" name="message" required placeholder="Share your Facebook page link or tell us a bit about your business"></textarea>
         <p class="error" data-error-for="message"></p>
       </div>
       <button class="btn btn--onlight" type="submit">Send request</button>
