@@ -19,42 +19,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://everlight-digital.com/apps/chrona.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://everlight-digital.com/apps/olive.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://everlight-digital.com/apps/pilgrim.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://everlight-digital.com/apps/prayerlist.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://everlight-digital.com/apps/regen.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://everlight-digital.com/apps/shepherd.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://everlight-digital.com/brendanos/data-deletion.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
@@ -409,12 +373,6 @@
     <priority>0.2</priority>
   </url>
   <url>
-    <loc>https://everlight-digital.com/linger/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
     <loc>https://everlight-digital.com/linger/privacy.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>yearly</changefreq>
@@ -499,8 +457,14 @@
     <priority>0.2</priority>
   </url>
   <url>
-    <loc>https://everlight-digital.com/pilgrim/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <loc>https://everlight-digital.com/pilgrim-music/friends-privacy.html</loc>
+    <lastmod>2026-07-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/pilgrim-music/friends-terms.html</loc>
+    <lastmod>2026-07-12</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -667,28 +631,22 @@
     <priority>0.2</priority>
   </url>
   <url>
+    <loc>https://everlight-digital.com/sortlight/privacy.html</loc>
+    <lastmod>2026-07-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
     <loc>https://everlight-digital.com/support.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://everlight-digital.com/tally/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
     <loc>https://everlight-digital.com/terms.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://everlight-digital.com/uncap/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/uncap/privacy.html</loc>

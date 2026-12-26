@@ -46,11 +46,11 @@
 <main>
 
 <h1>Margin Privacy Policy</h1>
-<p class="meta">Last updated: December 16, 2026</p>
+<p class="meta">Last updated: December 26, 2026</p>
 
 <p>This Privacy Policy describes how Everlight Digital ("we", "us") handles information when you use Margin: Podcast Player ("Margin") on iPhone and iPad, with its widgets, Apple Watch app and CarPlay support.</p>
 
-<p><strong>Margin collects almost nothing about you.</strong> There is no account, no sign-in, no advertising, no analytics, and no tracking. Your library, queue, listening history and stats live on your own device, and the stats are worked out there too. The only things that reach our server are the shared transcripts described below and, for Margin Plus members who use Episode Insights, a proof of their Plus purchase.</p>
+<p><strong>Margin collects almost nothing about you.</strong> There is no account, no sign-in, no advertising, no analytics, and no tracking. Your library, queue, listening history and stats live on your own device, and the stats are worked out there too. The only things that reach our server are the shared transcripts described below, requests to make a missing transcript if you allow them, and, for Margin Plus members who use Episode Insights or Ask this episode, a proof of their Plus purchase and the questions they ask.</p>
 
 <h2>Information We Collect</h2>
 <ul>
@@ -62,10 +62,11 @@
 </ul>
 
 <h2>Where Margin Connects</h2>
-<p>Margin keeps your library and listening data on your device; our server only handles shared transcripts, Episode Insights and Ask this episode (all described below). When you use it, your device talks directly to these services:</p>
+<p>Margin keeps your library and listening data on your device; our server only handles shared transcripts, transcript requests if you allow them, Episode Insights and Ask this episode (all described below). When you use it, your device talks directly to these services:</p>
 <ul>
   <li><strong>The podcast publisher you chose.</strong> Feeds, episode audio, artwork, chapters and publisher-provided transcripts are fetched straight from the host named in the show's feed. That host can see the request, as it can for any podcast app, including your IP address. If you add a private feed, its address (and any token in it) is sent to that host only.</li>
   <li><strong>Apple's public podcast search.</strong> Show and episode search, and Top Charts, use Apple's iTunes Search and lookup services. They receive the search text you type (and your device's region for charts), nothing else.</li>
+  <li><strong>The sermon list is inside the app.</strong> From version 1.2.4, Margin can find sermons by Bible passage. Looking through that list happens on your device and sends nothing to us. Playing a sermon connects to the ministry that publishes it, like any other podcast.</li>
   <li><strong>Spotify, only when you paste a Spotify link.</strong> Margin resolves the link using Spotify's public oEmbed service and the public show page, with no login and no cookies, to find the matching show in Apple's podcast directory.</li>
   <li><strong>Apple iCloud</strong>, for sync, unless you turn it off (see above).</li>
   <li><strong>Apple App Store</strong>, for downloading and updating the app.</li>
@@ -74,13 +75,26 @@
 <h2>Shared Transcript Cache</h2>
 <p>Margin can make a transcript on your iPhone using Apple's on-device speech recognition. Your audio is never uploaded. To save other listeners from repeating the work, Margin uses a shared transcript cache that we run on Cloudflare.</p>
 <ul>
-  <li><strong>What is sent when you open or make a transcript:</strong> Margin asks the cache whether a transcript already exists for the episode. The request contains only a one-way SHA-256 hash of the episode's public feed address and episode ID. It does not contain the show name, episode title, or your library.</li>
+  <li><strong>What is sent to look for a transcript:</strong> When you open a transcript, and in the background for episodes of yours that need one, Margin asks the cache whether a transcript already exists. This lookup contains only a one-way SHA-256 hash of the episode's public feed address and episode ID. It does not contain the show name, episode title, or your library.</li>
   <li><strong>What is uploaded:</strong> When a transcript has been made on your iPhone (or fetched from the show's own public feed), Margin may upload the transcript <em>text</em> with its timestamps (and speaker labels where they exist), stored under that same hash. No audio is uploaded. The upload carries no account, device identifier or user identifier.</li>
   <li><strong>Public episodes only:</strong> Feeds that look private (a login in the address, or a token in the address or path) are never looked up or uploaded.</li>
   <li><strong>What Cloudflare sees:</strong> As with any internet request, the Cloudflare service receives your IP address while handling the request. We do not use it to identify you.</li>
-  <li><strong>You can turn it off:</strong> In Margin, go to <em>Settings &rarr; Transcripts &rarr; Shared transcript cache</em>. It is on by default. When it is off, Margin neither looks up nor uploads shared transcripts, and transcribing on your iPhone still works.</li>
+  <li><strong>You can turn it off:</strong> In Margin, go to <em>Settings &rarr; Transcripts &rarr; Shared transcript cache</em>. It is on by default. When it is off, Margin neither looks up nor uploads shared transcripts, does not ask our server to make any, and transcribing on your iPhone still works.</li>
   <li><strong>How long transcripts are kept:</strong> A shared transcript is kept with its episode for as long as the cache runs, so no one has to transcribe that episode again. It holds no information about you, so there is nothing personal to delete.</li>
+  <li><strong>Transcripts we make ourselves:</strong> We also make transcripts for some public podcasts, including sermon podcasts, and keep them in the same cache.</li>
   <li><strong>Transcripts may contain mistakes.</strong> They come from automatic speech recognition, and a transcript someone else made is shown to you labeled as such.</li>
+</ul>
+
+<h2 id="transcript-requests">Transcripts Made by Margin's Server (Only If You Allow It)</h2>
+<p>From version 1.2.4, Margin can ask our server to make a transcript that nobody has made yet, so your device doesn't have to. Margin asks you once, and sends nothing for this unless you choose Allow. We are turning this on gradually. Until then, or whenever our server can't make a transcript, your device makes it.</p>
+<ul>
+  <li><strong>What is sent:</strong> the show's public feed address and the episode's ID, for up to 20 episodes at a time. Unlike the lookup above, this is not a one-way hash: our server needs to know which episode it is to find the audio. The request carries no name, account, device identifier or listening history.</li>
+  <li><strong>When it is sent:</strong> when you open an episode that has no transcript, and in the background for episodes that are waiting for one. Those come from Up Next, your downloads and the shows you follow or listen to most. Margin asks about each episode at most once a day.</li>
+  <li><strong>Private and paid shows are never sent.</strong> Margin leaves out any feed with a login, a token or anything after a question mark in its address.</li>
+  <li><strong>How the transcript is made:</strong> our server gets the episode's audio from the publisher's public address and turns it into text with speech recognition running on Modal, a cloud computing service. Modal receives the public addresses of the feed and the audio and the episode's ID, and nothing about you. The audio is deleted when the transcript is done.</li>
+  <li><strong>What we keep:</strong> the feed address and episode ID are deleted when the episode is finished, and after 48 hours at the latest. If our server could not make a transcript, it remembers only the one-way hash for up to 30 days so it doesn't try again. The finished transcript joins the shared cache described above, for everyone who listens to that episode.</li>
+  <li><strong>What Cloudflare sees:</strong> as above, your IP address while handling the request. We do not store it with your request or use it to identify you.</li>
+  <li><strong>You can change your answer</strong> at any time in <em>Settings &rarr; Transcripts &rarr; Let Margin's server make transcripts</em>.</li>
 </ul>
 
 <h2>Episode Insights (Margin Plus)</h2>
@@ -88,7 +102,7 @@
 <ul>
   <li><strong>What is sent:</strong> the same one-way hash of the episode described above, and Apple's signed record of your Margin Plus purchase so our server can check that Plus is active. That record comes from Apple's StoreKit and contains purchase details such as the product, purchase and expiry dates, and a transaction number. It does not contain your name, email, payment details or Apple ID.</li>
   <li><strong>How it is used:</strong> only to confirm Plus and to apply a fair-use limit of 20 new insights per day. The transaction number is kept for that daily count and then discarded. We do not link it to anything else about you.</li>
-  <li><strong>AI processing:</strong> to write the insights, the shared transcript text (never audio, and nothing about you) is sent to AI services: Cloudflare Workers AI, and OpenAI&rsquo;s model through OpenRouter. They receive only the transcript text and return the insights. The finished insights are stored with the episode's hash so other members can see them without repeating the work.</li>
+  <li><strong>AI processing:</strong> to write the insights, the shared transcript text (never audio, and nothing about you) is sent to AI services: Anthropic&rsquo;s Claude model, and Cloudflare Workers AI as a backup. They receive only the transcript text and return the insights. The finished insights are stored with the episode's hash so other members can see them without repeating the work.</li>
   <li><strong>Insights may contain mistakes.</strong> They are written by AI from an automatic transcript.</li>
 </ul>
 
@@ -96,7 +110,7 @@
 <p>Margin Plus members can type questions about an episode and get answers drawn from its shared transcript, with quotes that jump to that moment. Margin asks your permission before your first question is sent, and you can withdraw it in the app.</p>
 <ul>
   <li><strong>What is sent:</strong> your question, up to six earlier messages from the same conversation, the one-way hash of the episode described above, and Apple&rsquo;s signed record of your Margin Plus purchase (the same record described under Episode Insights).</li>
-  <li><strong>AI processing:</strong> our server sends your question, those earlier messages and the episode&rsquo;s transcript text to OpenAI&rsquo;s model through OpenRouter to write the answer. Please don&rsquo;t include personal information in your questions.</li>
+  <li><strong>AI processing:</strong> our server sends your question, those earlier messages and the episode&rsquo;s transcript text to Anthropic&rsquo;s Claude model to write the answer. Please don&rsquo;t include personal information in your questions.</li>
   <li><strong>What we keep:</strong> Margin does not store your questions or the answers. Our server logs only counts, timing and cost, never the text. The conversation stays on your iPhone and is cleared when you close the app.</li>
   <li><strong>Monthly limit:</strong> to apply a limit of 100 questions a month, our server keeps a count against your purchase&rsquo;s transaction number. The count is cleared at the start of each month and is not linked to anything else about you.</li>
   <li><strong>Answers may contain mistakes.</strong> They are written by AI from an automatic transcript.</li>
@@ -106,10 +120,10 @@
 <p>Margin is free to download, and following, searching, playing and downloading podcasts stay free. Margin Plus is an optional auto-renewing subscription (monthly, or yearly with a free trial). Purchases, renewals, cancellations and refunds are handled entirely by Apple through your Apple Account. We never receive your name, payment details or Apple ID. The app checks your Plus status on your device using Apple&rsquo;s StoreKit. The only times your purchase record is sent to us are when you ask for Episode Insights or use Ask this episode (see above). You can manage or cancel your subscription in <em>iOS Settings &rarr; [your name] &rarr; Subscriptions</em>, or from <em>Settings &rarr; Margin Plus</em> in the app.</p>
 
 <h2>How We Use Information</h2>
-<p>We do not use your personal information, because we never receive it. We hold the shared transcript text and Episode Insights described above, which contain no information about you, a Plus transaction number for one day when you use Episode Insights, and a monthly question count when you use Ask this episode. We do not keep the questions you ask.</p>
+<p>We use what reaches our server only to provide the features described above. We hold the shared transcript text and Episode Insights described above, which contain no information about you, the feed address and episode ID of a transcript you allowed us to make for 48 hours at most, a Plus transaction number for one day when you use Episode Insights, and a monthly question count when you use Ask this episode. We do not keep the questions you ask.</p>
 
 <h2>How We Share Information</h2>
-<p>We do not sell your data. Margin contains no advertising, no third-party analytics, no crash-reporting SDK and no tracking SDK. Its network connections are the ones listed under &ldquo;Where Margin Connects&rdquo; above. Transcript text, and the questions you ask in Ask this episode, may be processed by the AI services named above.</p>
+<p>We do not sell your data. Margin contains no advertising, no third-party analytics, no crash-reporting SDK and no tracking SDK. Its network connections are the ones listed under &ldquo;Where Margin Connects&rdquo; above. Transcript text, and the questions you ask in Ask this episode, may be processed by the AI services named above. Modal processes public episode audio to make transcripts.</p>
 
 <h2>Children</h2>
 <p>Margin is a general-audience podcast player and is not directed to children under 13. It does not knowingly collect personal information from anyone, of any age.</p>
