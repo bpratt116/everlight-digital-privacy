@@ -21,6 +21,9 @@
   });
 
   document.addEventListener('keydown', function (event) {
-    if (event.key === 'Escape') setOpen(false);
+    if (event.key !== 'Escape') return;
+    if (!header.classList.contains('is-open')) return;
+    setOpen(false);
+    toggle.focus();
   });
 })();
