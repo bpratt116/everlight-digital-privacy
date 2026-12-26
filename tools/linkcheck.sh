@@ -4,7 +4,7 @@
 set -uo pipefail
 cd "$(dirname "$0")/.." || exit 1
 
-pages=$(find index.html apps journal about products contact businesses -name '*.html' 2>/dev/null)
+pages=$(find index.html apps journal about products contact businesses churches -name '*.html' 2>/dev/null)
 
 resolve() {
   local fspath="$1"
