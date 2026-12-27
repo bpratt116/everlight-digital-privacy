@@ -20,6 +20,7 @@ const OUT = path.join(ROOT, 'sitemap.xml');
 const NOT_A_PAGE = new Set([
   'brand/partials/footer.html',
   'businesses/thanks.html',
+  'churches/thanks.html',
   // Legacy duplicates now 301 or canonicalized to /products/<app>/.
   'apps/chrona.html',
   'apps/olive.html',
@@ -41,7 +42,7 @@ function rank(file) {
   if (file === 'products/index.html' || file.startsWith('products/')) return { priority: '0.9', changefreq: 'monthly' };
   if (file === 'about/index.html' || file.startsWith('about/')) return { priority: '0.8', changefreq: 'monthly' };
   if (file === 'contact/index.html') return { priority: '0.7', changefreq: 'monthly' };
-  if (file === 'businesses/index.html') return { priority: '0.9', changefreq: 'monthly' };
+  if (file === 'businesses/index.html' || file === 'churches/index.html') return { priority: '0.9', changefreq: 'monthly' };
   if (file.startsWith('journal/')) return { priority: '0.8', changefreq: 'monthly' };
   if (['privacy.html', 'terms.html', 'support.html'].includes(file))
     return { priority: '0.3', changefreq: 'yearly' };

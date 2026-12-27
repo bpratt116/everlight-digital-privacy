@@ -108,6 +108,7 @@ function dateModified(file) {
 function classify(file) {
   if (file === 'index.html') return 'home';
   if (file === 'businesses/index.html') return 'businesses';
+  if (file === 'churches/index.html') return 'churches';
   if (file === 'products/index.html') return 'products-index';
   if (file === 'about/index.html') return 'about';
   if (file === 'about/story/index.html') return 'about-story';
@@ -502,6 +503,68 @@ function jsonLd(file, kind, title, desc) {
       breadcrumb([
         { name: 'Home', url: `${ORIGIN}/` },
         { name: 'Businesses', url: `${ORIGIN}/businesses/` },
+      ]),
+    ];
+  }
+
+  if (kind === 'churches') {
+    return [
+      {
+        '@type': 'Service',
+        name: 'Church websites and weekly communications',
+        url,
+        provider: { '@id': `${ORIGIN}/#org` },
+        description:
+          'Church websites, monthly care, and weekly announcements and social drafts. The church approves every post before anything publishes.',
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'Will you post without asking?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'No. Someone at your church approves every post before anything is scheduled or published.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Do you need pastoral care notes?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'No. We never ask for confidential care information. Drafts use public details such as the calendar and the sermon.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Who owns the website?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'You own your domain and your content. If you ever leave, we will hand your content over.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'How soon will you reply?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Send the waitlist form and we will reply within 2 business days.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is church pricing available now?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Not yet. Join the waitlist and we will share plain pricing when this work opens.',
+            },
+          },
+        ],
+      },
+      breadcrumb([
+        { name: 'Home', url: `${ORIGIN}/` },
+        { name: 'Churches', url: `${ORIGIN}/churches/` },
       ]),
     ];
   }
