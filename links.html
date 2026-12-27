@@ -36,42 +36,30 @@
   .lib-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
   .lib-link{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:var(--el-radius-md);background:var(--el-graphite);color:var(--el-cream);text-decoration:none;border:1px solid rgba(255,255,255,.06)}
   .lib-link img{width:44px;height:44px;border-radius:10px;flex:none}
-  .lib-link strong,.lib-signup h2,.lib-signup p{color:inherit}.lib-link strong{display:block}.lib-link span{font-size:.875rem;color:var(--el-mist)}
-  .lib-link--featured{background:var(--el-gradient);color:#fff;border:0}.lib-link--featured span{color:#fff;opacity:.9}
-  .lib-signup{color:var(--el-cream);margin-top:32px;padding:20px;border-radius:var(--el-radius-lg);background:var(--el-graphite)}
-  .lib-signup h2{margin:0 0 8px;font-size:1.1rem}
-  .lib-signup form{display:flex;gap:8px;flex-wrap:wrap}
-  .lib-signup input{flex:1 1 200px;padding:12px;border-radius:var(--el-radius-sm);border:1px solid var(--el-stone);background:var(--el-ink);color:var(--el-cream)}
-  .lib-signup button{padding:12px 18px;border:0;border-radius:var(--el-radius-sm);background:var(--el-gradient);color:#fff;font-weight:700}
-  .lib-foot{text-align:center;margin-top:28px;font-size:.8rem;color:var(--el-stone)}.lib-foot a{color:var(--el-mist)}
+  .lib-link strong{color:inherit}.lib-link strong{display:block}.lib-link span{font-size:.875rem;color:var(--el-mist)}
+  .lib-link--featured{background:var(--el-scrim),var(--el-gradient);color:#fff;border:0}.lib-link--featured span{color:#fff}
+  .lib-foot{text-align:center;margin-top:28px;font-size:.8rem;color:var(--el-mist)}.lib-foot a{color:var(--el-mist);text-decoration:underline}
+  body.lib a:focus-visible{outline-color:#fff}
 </style>
 </head>
 <body class="lib">
-<main class="lib-wrap">
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" class="lib-wrap">
   <header class="lib-head">
-    <img src="/brand/app-icon.svg" alt="Everlight Digital">
+    <img src="/brand/app-icon.svg" alt="">
     <h1>Brendan Pratt</h1>
     <p>Pastor &amp; app maker. Building quiet, honest tools for faith, family, and focus.</p>
   </header>
   <ul class="lib-list">
-    <li><a class="lib-link lib-link--featured" data-track href="https://apps.apple.com/us/app/pilgrim-prayer-list/id6813986018"><img src="/brand/app-icon.svg" alt="Pilgrim Prayer List app icon"><div><strong>Prayer List</strong><span>Keep the people you pray for close</span></div></a></li>
+    <li><a class="lib-link lib-link--featured" data-track href="https://apps.apple.com/us/app/pilgrim-prayer-list/id6813986018"><img src="/assets/apps/prayerlist/icon.png" alt=""><div><strong>Prayer List</strong><span>Keep the people you pray for close</span></div></a></li>
     <!-- TODO: Chrona App Store ID is a placeholder in repo (idXXXXXXXXXX). Linking product page until real URL exists. -->
-    <li><a class="lib-link" data-track href="/products/chrona/"><img src="/assets/apps/chrona/icon.png" alt="Chrona app icon"><div><strong>Chrona</strong><span>Make the most of your time</span></div></a></li>
-    <li><a class="lib-link" data-track href="https://apps.apple.com/us/app/olive-household-rhythms/id6762567367"><img src="/assets/apps/olive/icon.png" alt="Olive app icon"><div><strong>Olive</strong><span>A steady home for your family's week</span></div></a></li>
-    <li><a class="lib-link" data-track href="https://apps.apple.com/us/app/regen-athlete/id6764216927"><img src="/assets/apps/regen/icon.png" alt="Regen app icon"><div><strong>Regen</strong><span>Recovery insights for athletes</span></div></a></li>
-    <li><a class="lib-link" data-track href="https://apps.apple.com/us/app/pilgrim-bible-prayer/id6769929244"><img src="/assets/apps/pilgrim/icon.png" alt="Pilgrim Bible app icon"><div><strong>Pilgrim Bible</strong><span>A free Bible, without the guilt</span></div></a></li>
-    <li><a class="lib-link" data-track href="https://www.pastorshepherd.com"><img src="/assets/apps/shepherd/icon.png" alt="Pastor Shepherd app icon"><div><strong>Shepherd</strong><span>Pastoral care software for churches</span></div></a></li>
+    <li><a class="lib-link" data-track href="/products/chrona/"><img src="/assets/apps/chrona/icon.png" alt=""><div><strong>Chrona</strong><span>Make the most of your time</span></div></a></li>
+    <li><a class="lib-link" data-track href="https://apps.apple.com/us/app/olive-household-rhythms/id6762567367"><img src="/assets/apps/olive/icon.png" alt=""><div><strong>Olive</strong><span>A steady home for your family's week</span></div></a></li>
+    <li><a class="lib-link" data-track href="https://apps.apple.com/us/app/regen-athlete/id6764216927"><img src="/assets/apps/regen/icon.png" alt=""><div><strong>Regen</strong><span>Recovery insights for athletes</span></div></a></li>
+    <li><a class="lib-link" data-track href="https://apps.apple.com/us/app/pilgrim-bible-prayer/id6769929244"><img src="/assets/apps/pilgrim/icon.png" alt=""><div><strong>Pilgrim Bible</strong><span>A free Bible, without the guilt</span></div></a></li>
+    <li><a class="lib-link" data-track href="https://www.pastorshepherd.com"><img src="/assets/apps/shepherd/icon.png" alt=""><div><strong>Shepherd</strong><span>Pastoral care software for churches</span></div></a></li>
   </ul>
-  <section class="lib-signup" id="signup">
-    <h2>Get updates</h2>
-    <p>New apps and occasional notes. No spam.</p>
-    <!-- TODO(Resend): no backend yet. Wire this form to a Resend audience endpoint. -->
-    <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Coming soon';">
-      <input type="email" placeholder="you@example.com" aria-label="Email" required>
-      <button type="submit">Notify me</button>
-    </form>
-  </section>
-  <p class="lib-foot"><a href="/">everlight-digital.com</a> · <a href="/privacy">Privacy</a></p>
+  <p class="lib-foot">Everlight Digital LLC &middot; Quincy, Illinois, USA<br><a href="/">everlight-digital.com</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/cookies#settings" data-cookie-settings>Cookie settings</a></p>
 </main>
 <script>
 (function(){

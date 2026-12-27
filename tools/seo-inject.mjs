@@ -17,6 +17,13 @@ import path from 'node:path';
 const ORIGIN = 'https://everlight-digital.com';
 const OG_IMAGE = `${ORIGIN}/assets/og/default.png`;
 const SITE_NAME = 'Everlight Digital';
+const LEGAL_NAME = 'Everlight Digital LLC';
+const ADDRESS = {
+  '@type': 'PostalAddress',
+  addressLocality: 'Quincy',
+  addressRegion: 'IL',
+  addressCountry: 'US',
+};
 
 /* Google Search Console site-verification token — the `content` value from
    the meta tag GSC hands you under Settings > Ownership verification >
@@ -40,6 +47,9 @@ const CHECK = process.argv.includes('--check');
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const ANCHOR = '<link rel="stylesheet" href="/brand/site.css">';
+
+/** Pages people open to read a policy or get help. Apps link to them too. */
+const ANALYTICS_OFF = /(^|\/)(privacy|terms|cookies|refunds|support|data-deletion|friends-privacy|friends-terms)\.html$/;
 
 /** Pages that exist only as includes, not as routes. */
 const NOT_A_PAGE = new Set(['brand/partials/footer.html']);
@@ -133,7 +143,8 @@ const CANONICAL_OVERRIDE = {
   'tally/index.html': `${ORIGIN}/products/tally/`,
 };
 
-const NOINDEX_FOLLOW = new Set(Object.keys(CANONICAL_OVERRIDE));
+/** Plus pages kept only so old links still explain themselves. */
+const NOINDEX_FOLLOW = new Set([...Object.keys(CANONICAL_OVERRIDE), 'products/tally/index.html']);
 
 /** App story pages -> the thing they're selling. */
 const APPS = {
@@ -347,7 +358,6 @@ const PRODUCT_LIST = [
   { name: 'Uncap', url: `${ORIGIN}/products/uncap/` },
   { name: 'Scorekeep', url: `${ORIGIN}/products/scorekeep/` },
   { name: 'Linger', url: `${ORIGIN}/products/linger/` },
-  { name: 'Tally', url: `${ORIGIN}/products/tally/` },
   { name: 'Halcyon', url: `${ORIGIN}/products/halcyon/` },
   { name: 'Liftpad', url: `${ORIGIN}/products/liftpad/` },
   { name: 'WordFind', url: `${ORIGIN}/products/wordfind/` },
@@ -374,6 +384,8 @@ function jsonLd(file, kind, title, desc) {
     '@type': 'Organization',
     '@id': `${ORIGIN}/#org`,
     name: SITE_NAME,
+    legalName: LEGAL_NAME,
+    address: ADDRESS,
     url: `${ORIGIN}/`,
     logo: `${ORIGIN}/brand/lockup-light.svg`,
     email: 'brendan@everlight-digital.com',
@@ -401,6 +413,8 @@ function jsonLd(file, kind, title, desc) {
         '@type': 'ProfessionalService',
         '@id': `${ORIGIN}/#org`,
         name: SITE_NAME,
+        legalName: LEGAL_NAME,
+        address: ADDRESS,
         url: `${ORIGIN}/`,
         email: 'brendan@everlight-digital.com',
         logo: `${ORIGIN}/brand/lockup-light.svg`,
@@ -656,7 +670,9 @@ function buildBlock(file, html) {
     lines.push(`<script type="application/ld+json">${JSON.stringify(graph)}</script>`);
   }
 
-  lines.push(`<script src="/brand/analytics.js" defer></script>`, END);
+  // Policy, terms and support pages never load analytics or ask about cookies.
+  const off = ANALYTICS_OFF.test(file) ? ' data-analytics="off"' : '';
+  lines.push(`<script src="/brand/analytics.js"${off} defer></script>`, END);
   return lines.join('\n');
 }
 
