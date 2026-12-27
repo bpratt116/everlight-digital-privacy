@@ -1,18 +1,23 @@
+@font-face { font-family: 'Newsreader'; font-style: normal; font-display: swap; font-weight: 200 800;
+  src: url('/assets/fonts/newsreader-latin-opsz-normal.woff2') format('woff2'); }
 /* Everlight homepage — quiet, editorial layout. Loaded only by /index.html. */
 .home {
   --serif: 'Newsreader', 'Iowan Old Style', Georgia, 'Times New Roman', serif;
   --hl: #FFF1A8;
   color-scheme: light;
+  /* This page is always light, so pin the roles to their light values. */
+  --el-text: #2A2530; --el-heading: #0E0B14; --el-muted: #5F5965; --el-link: #6D28D9;
+  --el-tint: #F4EFE6; --el-surface: #FFFFFF; --el-hairline: rgba(14,11,20,0.08); --el-control: #827C88;
   background: #fff; color: var(--el-ink);
 }
 .home .site-header { background: rgba(255,255,255,.9); border-bottom: 1px solid rgba(14,11,20,.06); }
 .home .site-header a.brand { color: var(--el-ink); }
-.home .site-header nav a { color: var(--el-graphite); }
+.home .site-header nav a { color: var(--el-text); }
 .home .site-footer { background: #fff; color: var(--el-ink); }
 .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
 .skip { position:absolute; left:12px; top:-60px; z-index:50; background:var(--el-ink); color:#fff; padding:10px 16px; border-radius:8px; }
 .skip:focus { top:12px; }
-.home a:focus-visible, .home button:focus-visible { outline: 3px solid var(--el-violet); outline-offset: 3px; border-radius: 6px; }
+.home a:focus-visible, .home button:focus-visible { outline: 3px solid var(--el-link); outline-offset: 3px; border-radius: 6px; }
 
 .home main { max-width: none; margin: 0; padding: 0; }
 .home-hero, .home-lanes, .home-products, .home-cta { max-width: 1080px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
@@ -37,7 +42,7 @@
 .lane .actions, .home-cta .actions { margin: 0; display:flex; flex-wrap:wrap; align-items:center; gap: 12px 18px; }
 .store { display:inline-block; background: var(--el-ink); color:#fff; font-weight:700; font-size:15px; padding: 13px 24px; border-radius: 999px; }
 .store:hover { text-decoration:none; background: var(--el-graphite); }
-.more { color: var(--el-graphite); font-weight:600; }
+.more { color: var(--el-text); font-weight:600; }
 
 .home-products { padding-top: 36px; padding-bottom: 20px; }
 .home-products__head { text-align: center; margin-bottom: 24px; }
@@ -48,7 +53,7 @@
 .product-card img { width: 44px; height: 44px; border-radius: 11px; display: block; margin-bottom: 12px; }
 .product-card .name { font-weight: 800; font-size: 16px; }
 .product-card .tag { color: #5f5965; font-size: 14px; margin-top: 4px; line-height: 1.4; }
-.product-card .meta { color: var(--el-violet); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; margin-top: 10px; }
+.product-card .meta { color: var(--el-link); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; margin-top: 10px; }
 
 .home-cta { text-align: center; padding-top: 48px; padding-bottom: 72px; }
 .home-cta h2 { margin-bottom: 12px; }

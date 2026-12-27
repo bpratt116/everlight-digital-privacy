@@ -31,6 +31,8 @@ const NOT_A_PAGE = new Set([
   'uncap/index.html',
   'linger/index.html',
   'tally/index.html',
+  // No longer in development; the page stays for old links.
+  'products/tally/index.html',
 ]);
 
 /** Crawl weighting: marketing surfaces lead, legal boilerplate trails. */
@@ -43,7 +45,7 @@ function rank(file) {
   if (file === 'contact/index.html') return { priority: '0.7', changefreq: 'monthly' };
   if (file === 'businesses/index.html') return { priority: '0.9', changefreq: 'monthly' };
   if (file.startsWith('journal/')) return { priority: '0.8', changefreq: 'monthly' };
-  if (['privacy.html', 'terms.html', 'support.html'].includes(file))
+  if (['privacy.html', 'terms.html', 'cookies.html', 'refunds.html', 'support.html'].includes(file))
     return { priority: '0.3', changefreq: 'yearly' };
   return { priority: '0.2', changefreq: 'yearly' }; // per-app legal/support pages
 }

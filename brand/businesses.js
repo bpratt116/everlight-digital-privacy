@@ -15,36 +15,63 @@
 
   if (!form) return;
 
+  // This script writes clearer messages. Without it, the browser's own checks run.
+  form.noValidate = true;
+
   var thanks = document.getElementById('inquiry-thanks');
   var fallback = document.getElementById('inquiry-fallback');
   var status = document.getElementById('inquiry-status');
 
+  // Each message sits in the field's aria-describedby target, so a screen
+  // reader reads it with the field.
   function fieldError(name, message) {
     var el = form.querySelector('[data-error-for="' + name + '"]');
     if (el) el.textContent = message || '';
-  }
-
-  function clearErrors() {
-    form.querySelectorAll('[data-error-for]').forEach(function (el) { el.textContent = ''; });
+    var input = form.elements.namedItem(name);
+    if (!input) return;
+    if (message) input.setAttribute('aria-invalid', 'true');
+    else input.removeAttribute('aria-invalid');
   }
 
   function validEmail(value) {
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
   }
 
-  function validate() {
-    clearErrors();
-    var ok = true;
-    var name = form.elements.namedItem('name');
-    var business = form.elements.namedItem('business');
-    var email = form.elements.namedItem('email');
-
-    if (!name.value.trim()) { fieldError('name', 'Please enter your name.'); ok = false; }
-    if (!business.value.trim()) { fieldError('business', 'Please enter your business name.'); ok = false; }
-    if (!email.value.trim()) { fieldError('email', 'Please enter your email.'); ok = false; }
-    else if (!validEmail(email.value.trim())) { fieldError('email', 'Please enter a valid email address.'); ok = false; }
-    return ok;
+  function errorFor(name) {
+    var input = form.elements.namedItem(name);
+    var value = input.value.trim();
+    if (name === 'name') return value ? '' : 'Please enter your name.';
+    if (name === 'business') return value ? '' : 'Please enter your business name.';
+    if (name === 'email') {
+      if (!value) return 'Please enter your email.';
+      return validEmail(value) ? '' : 'Please enter a full email address, like name@example.com.';
+    }
+    if (name === 'consent') return input.checked ? '' : 'Please tick the box so we may use your details to reply.';
+    return '';
   }
+
+  var REQUIRED = ['name', 'business', 'email', 'consent'];
+
+  function validate() {
+    var first = null;
+    REQUIRED.forEach(function (name) {
+      var message = errorFor(name);
+      fieldError(name, message);
+      if (message && !first) first = form.elements.namedItem(name);
+    });
+    // Keyboard and screen reader users land on the first field to fix.
+    if (first) first.focus();
+    return !first;
+  }
+
+  // Once a field is marked wrong, clear the mark as soon as it is fixed.
+  REQUIRED.forEach(function (name) {
+    var input = form.elements.namedItem(name);
+    if (!input) return;
+    input.addEventListener(name === 'consent' ? 'change' : 'input', function () {
+      if (input.hasAttribute('aria-invalid') && !errorFor(name)) fieldError(name, '');
+    });
+  });
 
   function showThanks() {
     form.classList.add('is-hidden');
@@ -56,7 +83,7 @@
   }
 
   function showFallback() {
-    if (status) status.textContent = 'The form could not send just now.';
+    if (status) status.textContent = 'Your request did not go through.';
     if (fallback) fallback.classList.add('is-visible');
   }
 
@@ -79,7 +106,7 @@
       if (window.gtag) window.gtag('event', 'generate_lead', { form_name: 'businesses-inquiry' });
     }).catch(function () {
       showFallback();
-      if (submit) { submit.disabled = false; submit.textContent = 'Send request'; }
+      if (submit) { submit.disabled = false; submit.textContent = 'Send my request'; }
     });
   });
 })();
