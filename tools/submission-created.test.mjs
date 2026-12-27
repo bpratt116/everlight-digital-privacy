@@ -6,10 +6,13 @@ import {
   REPLY_TO,
   RESEND_EMAILS_URL,
   buildConfirmationEmail,
+  buildNotifyEmail,
   handleSubmissionCreated,
+  inquiryFromPayload,
 } from "../netlify/functions/submission-created.mjs";
 
 function sampleEvent(overrides = {}) {
+  const { data: dataOverrides, ...payloadOverrides } = overrides;
   return {
     payload: {
       form_name: FORM_NAME,
@@ -21,12 +24,13 @@ function sampleEvent(overrides = {}) {
         business: "Rivera Bakery",
         email: "owner@example.com",
         phone: "555-0100",
-        website: "riverabakery.com",
+        website: "facebook.com/riverabakery",
         request_type: "Free preview",
         message: "We need a simple site.",
         "form-name": FORM_NAME,
+        ...dataOverrides,
       },
-      ...overrides,
+      ...payloadOverrides,
     },
   };
 }
@@ -125,5 +129,48 @@ describe("submission-created", () => {
     assert.match(payload.text, /Brendan received your note and will reply within 2 business days/);
     assert.match(payload.text, /brendan@everlight-digital.com/);
     assert.equal(inquiry.form_name, "businesses-inquiry");
+  });
+
+  it("reads the v2 /businesses form fields, including an optional message", async () => {
+    const event = sampleEvent({
+      data: {
+        website: "Your website or Facebook page",
+        request_type: "Care only",
+        message: "",
+      },
+    });
+    const inquiry = inquiryFromPayload(event.payload);
+
+    assert.equal(inquiry.formName, "businesses-inquiry");
+    assert.equal(inquiry.name, "Alex Rivera");
+    assert.equal(inquiry.business, "Rivera Bakery");
+    assert.equal(inquiry.email, "owner@example.com");
+    assert.equal(inquiry.phone, "555-0100");
+    assert.equal(inquiry.website, "Your website or Facebook page");
+    assert.equal(inquiry.requestType, "Care only");
+    assert.equal(inquiry.message, "");
+
+    const notify = buildNotifyEmail(inquiry, "brendan@everlight-digital.com");
+    assert.match(notify.text, /Website: Your website or Facebook page/);
+    assert.match(notify.text, /Request type: Care only/);
+    assert.match(notify.text, /Message:\n\(not provided\)/);
+
+    const calls = [];
+    const result = await handleSubmissionCreated(event, {
+      env: { RESEND_API_KEY: "re_test_key" },
+      fetchImpl: async (url, init) => {
+        calls.push({ url, init });
+        return new Response(JSON.stringify({ id: "email_optional" }), {
+          status: 200,
+          headers: { "Content-Type": "application/json" },
+        });
+      },
+      log: mockLog(),
+    });
+
+    assert.equal(result.ok, true);
+    assert.equal(result.skipped, false);
+    assert.equal(result.confirmation, true);
+    assert.equal(calls.length, 1);
   });
 });

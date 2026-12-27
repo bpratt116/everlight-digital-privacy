@@ -1,14 +1,19 @@
 (function () {
   var form = document.getElementById('inquiry-form');
-  if (!form) return;
+  var typeSelect = document.getElementById('inq-type');
 
-  document.querySelectorAll('a[data-request-type]').forEach(function (link) {
-    link.addEventListener('click', function () {
-      var type = document.getElementById('inq-type');
-      var value = link.getAttribute('data-request-type');
-      if (type && value) type.value = value;
+  function setRequestType(value) {
+    if (!typeSelect || !value) return;
+    typeSelect.value = value;
+  }
+
+  document.querySelectorAll('[data-request-type]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      setRequestType(el.getAttribute('data-request-type'));
     });
   });
+
+  if (!form) return;
 
   var thanks = document.getElementById('inquiry-thanks');
   var fallback = document.getElementById('inquiry-fallback');
@@ -33,13 +38,11 @@
     var name = form.elements.namedItem('name');
     var business = form.elements.namedItem('business');
     var email = form.elements.namedItem('email');
-    var message = form.elements.namedItem('message');
 
     if (!name.value.trim()) { fieldError('name', 'Please enter your name.'); ok = false; }
     if (!business.value.trim()) { fieldError('business', 'Please enter your business name.'); ok = false; }
     if (!email.value.trim()) { fieldError('email', 'Please enter your email.'); ok = false; }
     else if (!validEmail(email.value.trim())) { fieldError('email', 'Please enter a valid email address.'); ok = false; }
-    if (!message.value.trim()) { fieldError('message', 'Please add a short message.'); ok = false; }
     return ok;
   }
 
