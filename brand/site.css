@@ -317,6 +317,9 @@ th {
   border: 1.5px solid rgba(255,255,255,0.6); }
 .btn--onlight { background: var(--el-ink); color: var(--el-paper); }
 
+.skip { position: absolute; left: 12px; top: -60px; z-index: 50; background: var(--el-ink); color: #fff; padding: 10px 16px; border-radius: 8px; }
+.skip:focus { top: 12px; }
+
 /* Site header (marketing nav, distinct from doc .topbar) */
 .site-header { position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.86);
   backdrop-filter: saturate(1.2) blur(8px); border-bottom: 1px solid rgba(14,11,20,0.06); }

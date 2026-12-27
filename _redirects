@@ -1,3 +1,23 @@
 /api/scorekeep/*  https://scorekeep-cards.bpratt116.workers.dev/api/scorekeep/:splat  200!
 /journal/why-calm-software.html  /journal/why-honest-software.html  301
 /journal/why-calm-software       /journal/why-honest-software       301
+
+# Legacy app story pages now live at /products/<app>/. Force so existing files do not win.
+/apps/chrona.html       /products/chrona/      301!
+/apps/chrona            /products/chrona/      301!
+/apps/olive.html        /products/olive/       301!
+/apps/olive             /products/olive/       301!
+/apps/pilgrim.html      /products/pilgrim/     301!
+/apps/pilgrim           /products/pilgrim/     301!
+/apps/prayerlist.html   /products/prayerlist/  301!
+/apps/prayerlist        /products/prayerlist/  301!
+/apps/regen.html        /products/regen/       301!
+/apps/regen             /products/regen/       301!
+/apps/shepherd.html     /products/shepherd/    301!
+/apps/shepherd          /products/shepherd/    301!
+/pilgrim/               /products/pilgrim/     301!
+/pilgrim                /products/pilgrim/     301!
+/pilgrim/index.html     /products/pilgrim/     301!
+/uncap/                 /products/uncap/       301!
+/uncap                  /products/uncap/       301!
+/uncap/index.html       /products/uncap/       301!
