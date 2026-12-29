@@ -29,9 +29,11 @@ const NOT_A_PAGE = new Set([
   'apps/regen.html',
   'apps/shepherd.html',
   'pilgrim/index.html',
-  'uncap/index.html',
   'linger/index.html',
   'tally/index.html',
+  // Retained for existing installs; not part of the public catalog.
+  'uncap/privacy.html',
+  'uncap/support.html',
 ]);
 
 /** Crawl weighting: marketing surfaces lead, legal boilerplate trails. */
