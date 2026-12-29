@@ -18,6 +18,12 @@
 /pilgrim/               /products/pilgrim/     301!
 /pilgrim                /products/pilgrim/     301!
 /pilgrim/index.html     /products/pilgrim/     301!
-/uncap/                 /products/uncap/       301!
-/uncap                  /products/uncap/       301!
-/uncap/index.html       /products/uncap/       301!
+# Uncap is no longer offered. Keep /uncap/privacy and /uncap/support reachable.
+/products/uncap/        /products/             301
+/products/uncap         /products/             301
+/products/uncap/index.html /products/          301
+/uncap/                 /products/             301!
+/uncap                  /products/             301!
+/uncap/index.html       /products/             301!
+/journal/uncap-voice-to-text-without-the-cloud.html /journal/ 301
+/journal/uncap-voice-to-text-without-the-cloud      /journal/ 301

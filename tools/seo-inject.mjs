@@ -129,12 +129,16 @@ const CANONICAL_OVERRIDE = {
   'apps/regen.html': `${ORIGIN}/products/regen/`,
   'apps/shepherd.html': `${ORIGIN}/products/shepherd/`,
   'pilgrim/index.html': `${ORIGIN}/products/pilgrim/`,
-  'uncap/index.html': `${ORIGIN}/products/uncap/`,
   'linger/index.html': `${ORIGIN}/products/linger/`,
   'tally/index.html': `${ORIGIN}/products/tally/`,
 };
 
-const NOINDEX_FOLLOW = new Set(Object.keys(CANONICAL_OVERRIDE));
+const NOINDEX_FOLLOW = new Set([
+  ...Object.keys(CANONICAL_OVERRIDE),
+  // Retained for existing installs; keep out of search results.
+  'uncap/privacy.html',
+  'uncap/support.html',
+]);
 
 /** App story pages -> the thing they're selling. */
 const APPS = {
@@ -315,28 +319,6 @@ APPS['products/scorekeep/index.html'] = {
   ],
 };
 
-APPS['products/uncap/index.html'] = {
-  name: 'Uncap',
-  os: 'macOS',
-  category: 'ProductivityApplication',
-  url: 'https://everlight.gumroad.com/l/uncap',
-  featureList: [
-    'Push to talk dictation',
-    'On-device recognition and cleanup',
-    'Speaking styles',
-    'Custom words',
-    'One purchase, no subscription',
-  ],
-  screenshot: [
-    'https://everlight-digital.com/assets/apps/uncap/shot-1.png',
-    'https://everlight-digital.com/assets/apps/uncap/shot-2.png',
-  ],
-  offers: [
-    { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free for the first 50 dictations' },
-    { '@type': 'Offer', price: '39.99', priceCurrency: 'USD', description: 'One purchase' },
-  ],
-};
-
 const PRODUCT_LIST = [
   { name: 'Pastor Shepherd', url: `${ORIGIN}/products/shepherd/` },
   { name: 'Margin', url: `${ORIGIN}/products/margin/` },
@@ -345,7 +327,6 @@ const PRODUCT_LIST = [
   { name: 'Olive', url: `${ORIGIN}/products/olive/` },
   { name: 'Chrona', url: `${ORIGIN}/products/chrona/` },
   { name: 'Regen', url: `${ORIGIN}/products/regen/` },
-  { name: 'Uncap', url: `${ORIGIN}/products/uncap/` },
   { name: 'Scorekeep', url: `${ORIGIN}/products/scorekeep/` },
   { name: 'Linger', url: `${ORIGIN}/products/linger/` },
   { name: 'Tally', url: `${ORIGIN}/products/tally/` },
