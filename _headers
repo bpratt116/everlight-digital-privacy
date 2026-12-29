@@ -1,0 +1,8 @@
+# Netlify. Merge into the site's own _headers if it gets one.
+/.well-known/apple-app-site-association
+  Content-Type: application/json
+
+/pray/*
+  Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; frame-ancestors 'self'
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff

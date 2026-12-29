@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "72J98QPTQV.com.brendanpratt.PrayerList"
+        ],
+        "components": [
+          {
+            "/": "/pray/",
+            "#": "?*",
+            "comment": "A list link. With nothing after the # the web page opens."
+          },
+          {
+            "/": "/pray",
+            "#": "?*"
+          }
+        ]
+      }
+    ]
+  }
+}
