@@ -55,7 +55,7 @@
   <li>Halcyon has no account and does not ask for your name, email address or phone number.</li>
   <li>To show weather, map points for your location and your places go to weather services, some of them through Halcyon's server.</li>
   <li>The free version shows ads from Google.</li>
-  <li>Ask Halcyon sends your questions to an AI company only if you have Halcyon Plus and choose "Use Claude".</li>
+  <li>Ask Halcyon sends your questions to an AI company only if you have Halcyon Plus and allow deeper answers.</li>
 </ul>
 
 <h2>Location</h2>
@@ -85,18 +85,20 @@
 <ul>
   <li>A plan's map point, to get its weather, as described under Location.</li>
   <li>A plan's address, sent to <strong>Apple Maps</strong> to find it, only if you turn on "Look up plan addresses with Apple Maps" or approve a single lookup.</li>
-  <li>Some plan details, sent to Anthropic, only with Ask with Claude (below). Words you type can include plan titles.</li>
+  <li>Some plan details, sent to Anthropic, only with deeper answers in Ask Halcyon (below). Words you type can include plan titles.</li>
 </ul>
 
 <h2>Notifications and Live Activities</h2>
 <p>Alerts, summaries and the rain timing card are made on your device. Halcyon does not use a push notification server. Severe weather alerts are free for everyone. Delivery depends on iOS, so do not rely on Halcyon as your only warning.</p>
 
 <h2>Ask Halcyon</h2>
-<p>Without Claude, Ask Halcyon answers on your device. It may fetch weather as described above.</p>
-<p><strong>Ask Halcyon with Claude (Halcyon Plus, only if you turn it on).</strong> Halcyon Plus subscribers can have Ask Halcyon answered by Claude, an AI model from Anthropic. It is off until you choose "Use Claude", and you can change your choice in Settings. When it is on, Halcyon sends Anthropic, through Halcyon's server:</p>
+<p>Without deeper answers, Ask Halcyon answers on your device. It may fetch weather as described above.</p>
+<p>The name of a town you ask about also goes to Halcyon's town search and weather services. The search works as under Searching for places, and the town's forecast as under Location. This happens with or without deeper answers.</p>
+<p><strong>Deeper answers (Halcyon Plus, only if you allow them).</strong> Halcyon Plus subscribers can get deeper answers in Ask Halcyon. They are written by Claude, an AI model from Anthropic. They are off until you choose "Allow" on the screen "Get deeper answers?", and you can change your choice in Settings. When they are on, Halcyon sends Anthropic, through Halcyon's server:</p>
 <ul>
   <li>your question;</li>
   <li>earlier questions and answers in the same conversation;</li>
+  <li>the town and dates of the trip you are talking about;</li>
   <li>the weather facts and alerts Claude asks for;</li>
   <li>your plans as type, time and indoor or outdoor, without their titles, and your free time;</li>
   <li>the names, types and lengths of your activities and their best times;</li>
@@ -104,10 +106,10 @@
 </ul>
 <p>It also sends the names of your saved places, the place you are looking at, and the town you are in if Halcyon uses your location. A saved name that has a number or looks like a street address is replaced. Other names are sent as you see them. A plan is named by its type. Halcyon does not send event titles, notes, guests and locations, or your exact location.</p>
 <p>Words you type can be sent as you type them, including names, addresses and plan titles. Where your typed words hold a plan title of two or more words, it is replaced by the plan's type. In a question Halcyon wrote about a plan, also after you edit it, every plan title is replaced.</p>
-<p>When Claude is off, your questions are not sent to Anthropic. When it is on, a question may already have been sent even if your phone gives the answer.</p>
+<p>When deeper answers are off, your questions are not sent to Anthropic. When they are on, a question may already have been sent even if your phone gives the answer.</p>
 <p>Halcyon's server also receives your Halcyon Plus purchase record from Apple and a random purchase ID, to check your subscription and count your questions. It does not give those to Anthropic. The server keeps a question for at most two minutes while it is being answered. Its logs hold only the outcome, the number of steps and the cost, with the call and token counts behind that cost and, if Apple could not be asked, a fixed word for why. It keeps a coded form of your subscription and a random question number to count use until the end of the following month. Our hosting company, Cloudflare, can recover deleted server data for up to 30 days, so a question is not gone the moment it is answered. Your internet address is used briefly to limit how many requests can be made; Halcyon's server does not log or store it.</p>
 <p>Anthropic does not use what is sent to train its models by default, and deletes it within 30 days of receipt, except where its terms allow longer: content flagged as breaking its usage policy may be kept for up to 2 years, and safety scores for up to 7 years, and it may keep data where the law requires. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">how long Anthropic stores data</a> and <a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">whether it is used for training</a>.</p>
-<p>If an answer offers to save a place and you tap Review, Halcyon sends the place name you typed to Apple Maps to find it. Nothing is looked up before you tap.</p>
+<p>If an answer offers to save a place Halcyon has not already looked up and you tap Review, Halcyon sends the place name you typed to Apple Maps to find it.</p>
 
 <h2>Ads</h2>
 <p>The free version shows ads using Google AdMob. Google's software can collect your internet address (and from it your approximate location), device identifiers, how you use the app and the ads, ads you have seen, and crash and performance information. Google uses this to show and measure ads, for analytics and to fix problems. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
@@ -119,7 +121,7 @@
 </ul>
 
 <h2>Purchases</h2>
-<p>Apple handles payment. We do not receive your card details. Halcyon checks your purchases with Apple on your device. For Halcyon Plus it attaches a random purchase ID to the purchase, kept in your device's keychain and in your iCloud. That ID and your purchase record reach Halcyon's server only when you use Ask with Claude.</p>
+<p>Apple handles payment. We do not receive your card details. Halcyon checks your purchases with Apple on your device. For Halcyon Plus it attaches a random purchase ID to the purchase, kept in your device's keychain and in your iCloud. That ID and your purchase record reach Halcyon's server only when you use deeper answers in Ask Halcyon.</p>
 
 <h2>Crash data and messages to us</h2>
 <p>Halcyon has no crash reporting or analytics software of its own. Google's ad software collects the information listed under Ads. If you chose in iOS to share analytics with app developers, Apple may give us crash reports.</p>
@@ -132,7 +134,7 @@
   <li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>: hosts Halcyon's servers.</li>
   <li><a href="https://www.weatherapi.com/privacy.aspx">WeatherAPI.com</a>, <a href="https://openweather.co.uk/privacy-policy">OpenWeather</a>, <a href="https://www.airnow.gov/">AirNow</a> and <a href="https://rainbow.ai/privacy-policy">Rainbow.ai</a>: weather, air quality and radar.</li>
   <li><a href="https://policies.google.com/privacy">Google</a>: ads and consent.</li>
-  <li><a href="https://www.anthropic.com/legal/privacy">Anthropic</a>: Ask with Claude, only if you turn it on.</li>
+  <li><a href="https://www.anthropic.com/legal/privacy">Anthropic</a>: deeper answers in Ask Halcyon, only if you allow them.</li>
 </ul>
 <p>We do not sell your information for money. Ads are the part of Halcyon where information goes to another company for advertising, including tracking if you allow it. Some laws call that "sharing" or "selling".</p>
 <p>Halcyon also reads public space weather data from NOAA; that request carries no place.</p>
@@ -145,7 +147,7 @@
   <li><strong>Notifications and rain timing:</strong> Halcyon's Settings, or iOS Settings &gt; Notifications.</li>
   <li><strong>Tracking:</strong> iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
   <li><strong>Ad consent (Europe):</strong> Halcyon's Settings &gt; Privacy choices.</li>
-  <li><strong>Ask with Claude:</strong> Halcyon's Settings &gt; Answer with Claude.</li>
+  <li><strong>Deeper answers:</strong> Halcyon's Settings &gt; Ask Halcyon &gt; Deeper answers.</li>
 </ul>
 
 <h2>Deleting your information</h2>
