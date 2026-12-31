@@ -60,7 +60,7 @@
 
 <h2>Location</h2>
 <p>Location permission is optional. You can add places by name instead. If you allow it, Halcyon uses your location while you use the app to show the weather where you are.</p>
-<p>Halcyon asks iOS for accuracy of about one kilometer, but the point it gets can be finer. A weather request can carry that point, or the point of a saved place, as precisely as Halcyon has it, often rounded to about 10 meters. Halcyon sends these requests for your current location, your saved places and places in your plans. Widgets and background refresh send them too.</p>
+<p>Halcyon asks iOS for accuracy of about one kilometer, but the point it gets can be finer. A weather request can carry that point, or the point of a saved place, as precisely as Halcyon has it, often rounded to about 10 meters. Halcyon sends these requests for your current location, your saved places, places in your plans and towns you ask about in Ask Halcyon. Widgets and background refresh send them too.</p>
 <ul>
   <li><strong>Apple</strong> receives the point from your device for weather (Apple Weather), for the name of the town you are in, for time zones and for maps.</li>
   <li><strong>The US National Weather Service</strong> receives the point from your device for alerts and some forecasts.</li>
@@ -93,7 +93,7 @@
 
 <h2>Ask Halcyon</h2>
 <p>Without deeper answers, Ask Halcyon answers on your device. It may fetch weather as described above.</p>
-<p>The name of a town you ask about also goes to Halcyon's town search and weather services. The search works as under Searching for places, and the town's forecast as under Location. This happens with or without deeper answers.</p>
+<p>The name of a town you ask about also goes to Halcyon's town search and weather services. The town name goes through Halcyon's weather server to WeatherAPI.com, and our server keeps the search text and its results for up to 24 hours. The town's forecast is fetched as under Location. This happens with or without deeper answers.</p>
 <p><strong>Deeper answers (Halcyon Plus, only if you allow them).</strong> Halcyon Plus subscribers can get deeper answers in Ask Halcyon. They are written by Claude, an AI model from Anthropic. They are off until you choose "Allow" on the screen "Get deeper answers?", and you can change your choice in Settings. When they are on, Halcyon sends Anthropic, through Halcyon's server:</p>
 <ul>
   <li>your question;</li>
