@@ -198,8 +198,8 @@ th {
 .card a { font-weight: 700; }
 .card .sub { color: var(--el-stone); font-size: 14px; margin-top: 6px; }
 .card.accent {
-  background: linear-gradient(135deg, rgba(245,176,66,0.08) 0%, rgba(124,58,237,0.06) 100%);
-  border-color: rgba(124,58,237,0.18);
+  background: #f6f7f9;
+  border-color: rgba(29, 29, 31, 0.08);
 }
 
 /* Index primary grid */
@@ -349,8 +349,7 @@ th {
 .section { padding: 72px 0; }
 .section--tint { background: var(--el-cream); }
 .eyebrow { font-size: 13px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
-  background: var(--el-gradient-text); -webkit-background-clip: text; background-clip: text;
-  -webkit-text-fill-color: transparent; margin: 0 0 10px; }
+  color: #6e6e73; margin: 0 0 10px; }
 .section h2 { border: 0; font-size: 30px; margin: 0 0 28px; }
 
 /* Pillars */
