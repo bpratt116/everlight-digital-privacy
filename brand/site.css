@@ -291,6 +291,12 @@ th {
 }
 .site-footer a { color: var(--el-graphite); font-weight: 600; }
 .site-footer a:hover { color: var(--el-violet); }
+.site-footer .foot-tagline {
+  display: block;
+  margin: 4px 0 8px;
+  font-weight: 500;
+  color: inherit;
+}
 .site-footer .legal { margin-top: 8px; }
 
 /* Utility */
