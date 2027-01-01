@@ -21,3 +21,9 @@
 /uncap/                 /products/uncap/       301!
 /uncap                  /products/uncap/       301!
 /uncap/index.html       /products/uncap/       301!
+
+# Apps that are not Everlight products.
+/products/persue-bible/     /products/    301!
+/products/persue-bible      /products/    301!
+/products/persue-prayer/    /products/    301!
+/products/persue-prayer     /products/    301!
