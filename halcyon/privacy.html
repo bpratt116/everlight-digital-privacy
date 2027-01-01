@@ -46,48 +46,131 @@
 <main>
 
 <h1>Halcyon Privacy Policy</h1>
-<p class="meta">Last updated: May 4, 2026</p>
+<p class="meta">Last updated: January 1, 2027</p>
 
-<p>This Privacy Policy describes how Everlight Digital ("we", "us") collects, uses, and shares information when you use the Halcyon weather app ("Halcyon") on iPhone, iPad, and Apple Watch.</p>
+<p>This Privacy Policy describes how Everlight Digital ("we", "us") handles information when you use the Halcyon weather app ("Halcyon") on iPhone and iPad, including its widgets. It describes version 2.0.0.</p>
 
-<h2>Information We Collect</h2>
+<h2>In short</h2>
 <ul>
-  <li><strong>Location:</strong> If you grant location permission, your device location is used to fetch local weather. Location is processed on-device and sent to Apple WeatherKit and (for the radar redesign) RainViewer to retrieve forecast data. We do not store your location on our servers.</li>
-  <li><strong>Saved locations:</strong> City names you save are stored locally on your device.</li>
-  <li><strong>Settings:</strong> Unit preferences and theme stored locally.</li>
-  <li><strong>Device data:</strong> Device model, iOS version, app version, and crash logs.</li>
-  <li><strong>Advertising identifier (IDFA):</strong> If you grant App Tracking Transparency permission, Google AdMob may use IDFA to deliver personalized ads. If you decline, ads are non-personalized.</li>
-  <li><strong>Subscription status:</strong> Managed by Apple and RevenueCat to determine whether you see ads.</li>
+  <li>Halcyon has no account and does not ask for your name, email address or phone number.</li>
+  <li>To show weather, map points for your location and your places go to weather services, some of them through Halcyon's server.</li>
+  <li>The free version shows ads from Google.</li>
+  <li>Ask Halcyon sends your questions to an AI company only if you have Halcyon Plus and allow deeper answers.</li>
 </ul>
 
-<h2>How We Use Information</h2>
+<h2>Location</h2>
+<p>Location permission is optional. You can add places by name instead. If you allow it, Halcyon uses your location while you use the app to show the weather where you are.</p>
+<p>Halcyon asks iOS for accuracy of about one kilometer, but the point it gets can be finer. A weather request can carry that point, or the point of a saved place, as precisely as Halcyon has it, often rounded to about 10 meters. Halcyon sends these requests for your current location, your saved places and places in your plans. Widgets and background refresh send them too. When you ask Ask Halcyon about another town, it sends a request for that town too.</p>
 <ul>
-  <li>To fetch and display weather, severe alerts, and radar for your location</li>
-  <li>To deliver ads in the free tier (Premium tier is ad-free)</li>
-  <li>To diagnose crashes and improve the app</li>
+  <li><strong>Apple</strong> receives the point from your device for weather (Apple Weather), for the name of the town you are in, for time zones and for maps.</li>
+  <li><strong>The US National Weather Service</strong> receives the point from your device for alerts and some forecasts.</li>
+  <li><strong>NOAA Tides and Currents</strong> receives the ID of a tide station near a coastal place, not the point itself.</li>
+  <li><strong>Halcyon's weather server</strong>, hosted by Cloudflare, receives the point and passes it, sometimes rounded, to <strong>WeatherAPI.com</strong> (forecasts, astronomy, history), <strong>OpenWeather</strong> (outlook text, comparisons, history) or <strong>AirNow</strong> (US air quality).</li>
+  <li><strong>Rainbow.ai</strong> and <strong>OpenWeather</strong> map layers are fetched through our server by map tile number, which shows the area you are looking at.</li>
+</ul>
+<p>Services you reach through our server get the request from the server, not straight from your device. Services you reach straight from your device also receive your internet address. Cloudflare processes each request to our server, including your internet address.</p>
+<p><strong>What our weather server keeps.</strong> To avoid asking the same thing twice, it stores replies filed under the place's coordinates and the date or time, with no name, account or device ID: up to 30 days for past weather and for sun and moon times, up to one hour for air quality, and up to 30 minutes for forecasts.</p>
+<p>Version 1.3.1 and earlier can also send your point to Open-Meteo.</p>
+
+<h2>Searching for places</h2>
+<p>When you search for a city, what you type goes to Apple Maps and, through our weather server, to WeatherAPI.com. Our server keeps the search text and its results for up to 24 hours.</p>
+
+<h2>Saved places and settings</h2>
+<p>Saved places, units and other settings are stored on your device. If you use iCloud, your saved places (names and coordinates), your unit settings and a random purchase ID (see Purchases) are also copied to your own iCloud so your devices match. Your current location is not part of that copy.</p>
+<p>Your activities, activity feedback, plan corrections and Ask Halcyon conversations are also stored on your device.</p>
+
+<h2>Calendar</h2>
+<p>Calendar access is optional. If you allow it, Halcyon reads the calendars you choose, on your device, to show the weather around your plans. Halcyon adds or changes an event only after you approve it.</p>
+<p>What can leave your device:</p>
+<ul>
+  <li>A plan's map point, to get its weather, as described under Location.</li>
+  <li>A plan's address, sent to <strong>Apple Maps</strong> to find it, only if you turn on "Look up plan addresses with Apple Maps" or approve a single lookup.</li>
+  <li>Some plan details, sent to Anthropic, only with deeper answers in Ask Halcyon (below). Words you type can include plan titles.</li>
 </ul>
 
-<h2>How We Share Information</h2>
+<h2>Notifications and Live Activities</h2>
+<p>Alerts, summaries and the rain timing card are made on your device. Halcyon does not use a push notification server. Severe weather alerts are free for everyone. Delivery depends on iOS, so do not rely on Halcyon as your only warning.</p>
+
+<h2>Ask Halcyon</h2>
+<p>Without deeper answers, Ask Halcyon answers on your device. It may fetch weather as described above.</p>
+<p>The name of a town you ask about also goes to Halcyon's town search and weather services. The town name goes to Apple Maps and, through Halcyon's weather server, to WeatherAPI.com. Our server keeps the search text and its results for up to 24 hours. The town's forecast is fetched as under Location. This happens with or without deeper answers.</p>
+<p><strong>Deeper answers (Halcyon Plus, only if you allow them).</strong> Halcyon Plus subscribers can get deeper answers in Ask Halcyon. They are written by Claude, an AI model from Anthropic. They are off until you choose "Allow" on the screen "Get deeper answers?", and you can change your choice in Settings. When they are on, Halcyon sends Anthropic, through Halcyon's server:</p>
 <ul>
-  <li><strong>Apple WeatherKit</strong> — weather data; subject to <a href="https://developer.apple.com/weatherkit/data-source-attribution/">Apple's data-source attribution</a></li>
-  <li><strong>RainViewer</strong> — radar tile data</li>
-  <li><strong>Google AdMob</strong> — advertising. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
-  <li><strong>Apple</strong> (App Store, push notifications)</li>
-  <li><strong>RevenueCat</strong> — subscription management</li>
+  <li>your question;</li>
+  <li>earlier questions and answers in the same conversation;</li>
+  <li>the town and dates of the trip you are talking about;</li>
+  <li>the weather facts and alerts Claude asks for;</li>
+  <li>your plans as type, time and indoor or outdoor, without their titles, and your free time;</li>
+  <li>the names, types and lengths of your activities and their best times;</li>
+  <li>and the time, your time zone and your units.</li>
 </ul>
-<p>We do not sell your data.</p>
+<p>It also sends the names of your saved places, the place you are looking at, and the town you are in if Halcyon uses your location. A saved name that has a number or looks like a street address is replaced. Other names are sent as you see them. A plan is named by its type. Halcyon does not send event titles, notes, guests and locations, or your exact location.</p>
+<p>Words you type can be sent as you type them, including names, addresses and plan titles. Where your typed words hold a plan title of two or more words, it is replaced by the plan's type. In a question Halcyon wrote about a plan, also after you edit it, every plan title is replaced.</p>
+<p>When deeper answers are off, your questions are not sent to Anthropic. When they are on, a question may already have been sent even if your phone gives the answer.</p>
+<p>Halcyon's server also receives your Halcyon Plus purchase record from Apple and a random purchase ID, to check your subscription and count your questions. It does not give those to Anthropic. The server keeps a question for at most two minutes while it is being answered. Its logs hold only the outcome, the number of steps and the cost, with the call and token counts behind that cost and, if Apple could not be asked, a fixed word for why. It keeps a coded form of your subscription and a random question number to count use until the end of the following month. Our hosting company, Cloudflare, can recover deleted server data for up to 30 days, so a question is not gone the moment it is answered. Your internet address is used briefly to limit how many requests can be made; Halcyon's server does not log or store it.</p>
+<p>Anthropic does not use what is sent to train its models by default, and deletes it within 30 days of receipt, except where its terms allow longer: content flagged as breaking its usage policy may be kept for up to 2 years, and safety scores for up to 7 years, and it may keep data where the law requires. See <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">how long Anthropic stores data</a> and <a href="https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training">whether it is used for training</a>.</p>
+<p>If an answer offers to save a place Halcyon has not already looked up and you tap Review, Halcyon sends the place name you typed to Apple Maps to find it.</p>
+
+<h2>Ads</h2>
+<p>The free version shows ads using Google AdMob. Google's software can collect your internet address (and from it your approximate location), device identifiers, how you use the app and the ads, ads you have seen, and crash and performance information. Google uses this to show and measure ads, for analytics and to fix problems. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>Halcyon does not add your location, saved places, calendar or questions to ad requests.</p>
+<ul>
+  <li><strong>Tracking.</strong> On a later day of use, Halcyon may show a short note and then iOS asks whether ads may track you. Only if you allow it can Google use your device's advertising identifier. Until you allow it, or if you say no, you still see ads, without that identifier.</li>
+  <li><strong>Consent in Europe.</strong> In the European Economic Area, the United Kingdom and Switzerland, Google's consent form asks about ads before they are requested. You can change your answer under "Privacy choices" in Halcyon's Settings.</li>
+  <li><strong>No ads.</strong> With Halcyon Plus or Ad-Free, Halcyon shows no ads. Once it knows you have one of these plans, it does not start Google's ad or consent software when the app opens.</li>
+</ul>
+
+<h2>Purchases</h2>
+<p>Apple handles payment. We do not receive your card details. Halcyon checks your purchases with Apple on your device. For Halcyon Plus it attaches a random purchase ID to the purchase, kept in your device's keychain and in your iCloud. That ID and your purchase record reach Halcyon's server only when you use deeper answers in Ask Halcyon.</p>
+
+<h2>Crash data and messages to us</h2>
+<p>Halcyon has no crash reporting or analytics software of its own. Google's ad software collects the information listed under Ads. If you chose in iOS to share analytics with app developers, Apple may give us crash reports.</p>
+<p>If you email us, or send a forecast report from the app (it opens an email with the place name, weather source, time and your notes, for you to send), we receive what you send and your email address, and use it to answer you and improve Halcyon.</p>
+
+<h2>Who receives information</h2>
+<ul>
+  <li><a href="https://www.apple.com/legal/privacy/">Apple</a>: weather, maps, address lookups, Siri, iCloud, purchases.</li>
+  <li><a href="https://www.weather.gov/privacy">National Weather Service</a> and NOAA: alerts, forecasts and tides.</li>
+  <li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>: hosts Halcyon's servers.</li>
+  <li><a href="https://www.weatherapi.com/privacy.aspx">WeatherAPI.com</a>, <a href="https://openweather.co.uk/privacy-policy">OpenWeather</a>, <a href="https://www.airnow.gov/">AirNow</a> and <a href="https://rainbow.ai/privacy-policy">Rainbow.ai</a>: weather, air quality and radar.</li>
+  <li><a href="https://policies.google.com/privacy">Google</a>: ads and consent.</li>
+  <li><a href="https://www.anthropic.com/legal/privacy">Anthropic</a>: deeper answers in Ask Halcyon, only if you allow them.</li>
+</ul>
+<p>Each of these companies handles the information under its own terms and privacy policy, which commit it to protect that information. We give them only what is described above, for the purposes described above.</p>
+<p>We do not sell your information for money. Ads are the part of Halcyon where information goes to another company for advertising, including tracking if you allow it. Some laws call that "sharing" or "selling".</p>
+<p>Halcyon also reads public space weather data from NOAA; that request carries no place.</p>
+
+<h2>How to turn things off</h2>
+<ul>
+  <li><strong>Location:</strong> iOS Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Halcyon.</li>
+  <li><strong>Calendar:</strong> iOS Settings &gt; Privacy &amp; Security &gt; Calendars.</li>
+  <li><strong>Address lookups:</strong> the "Look up plan addresses with Apple Maps" switch in Halcyon's calendar screen.</li>
+  <li><strong>Notifications and rain timing:</strong> Halcyon's Settings, or iOS Settings &gt; Notifications.</li>
+  <li><strong>Tracking:</strong> iOS Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+  <li><strong>Ad consent (Europe):</strong> Halcyon's Settings &gt; Privacy choices.</li>
+  <li><strong>Deeper answers:</strong> Halcyon's Settings &gt; Ask Halcyon &gt; Deeper answers.</li>
+</ul>
+
+<h2>Deleting your information</h2>
+<ul>
+  <li>Delete saved places and Ask conversations in the app. Deleting Halcyon removes what it stored in the app on that device.</li>
+  <li>Deleting the app does not remove the iCloud copy or the purchase ID in your keychain. To clear saved places from iCloud, remove them in Halcyon on each of your devices first.</li>
+  <li>Our servers' stored weather replies and question counts expire on their own. Question counts are erased early in the month after the "following month" named above, and Cloudflare can recover deleted data for up to 30 days.</li>
+  <li>To ask us to delete information, including emails you sent us, write to <a href="mailto:brendan@everlight-digital.com">brendan@everlight-digital.com</a>. Our server records carry no name or email address, so we may not be able to tell which are yours.</li>
+  <li>Information held by Apple, Google, Anthropic and the weather services is handled under their policies, linked above.</li>
+</ul>
 
 <h2>Children</h2>
-<p>Halcyon is not directed to children under 13 and does not knowingly collect their personal information.</p>
+<p>Halcyon is not directed to children under 13 and we do not knowingly collect their personal information.</p>
 
 <h2>Your Rights</h2>
-<p>You can revoke location permission at any time in iOS Settings. You can revoke tracking permission in iOS Settings &gt; Privacy &gt; Tracking. EU/UK users have GDPR rights; California users have CCPA rights. Contact <a href="mailto:brendan@everlight-digital.com">brendan@everlight-digital.com</a>.</p>
+<p>Depending on where you live, for example under GDPR in the EU and UK or CCPA in California, you may have rights to see, correct or delete personal information, or to object to its use. Contact <a href="mailto:brendan@everlight-digital.com">brendan@everlight-digital.com</a>.</p>
 
 <h2>Security</h2>
-<p>All network requests use HTTPS. No personal account is required.</p>
+<p>Halcyon's requests to weather services and to our servers use HTTPS. No personal account is required.</p>
 
 <h2>Changes to This Policy</h2>
-<p>We may update this policy. Material changes will be announced in-app.</p>
+<p>We may update this policy. The date at the top shows the latest version.</p>
 
 <h2>Contact</h2>
 <p>Everlight Digital<br>Email: <a href="mailto:brendan@everlight-digital.com">brendan@everlight-digital.com</a></p>
