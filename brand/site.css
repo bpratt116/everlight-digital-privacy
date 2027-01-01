@@ -46,8 +46,9 @@ a:hover { text-decoration: underline; }
 
 /* ----- Top bar (doc pages) ----- */
 .topbar {
-  background: var(--el-gradient);
+  background: #f6f7f9;
   padding: 16px 24px;
+  border-bottom: 1px solid rgba(29, 29, 31, 0.08);
 }
 .topbar-inner {
   max-width: 880px;
@@ -65,21 +66,21 @@ a:hover { text-decoration: underline; }
 .topbar a.brand:hover { text-decoration: none; opacity: 0.92; }
 .topbar a.brand img { height: 30px; width: auto; display: block; }
 .topbar nav a {
-  color: rgba(255,255,255,0.92);
+  color: #6e6e73;
   font-weight: 600;
   font-size: 14px;
   letter-spacing: 0.02em;
   margin-left: 22px;
 }
-.topbar nav a:hover { color: #FFF; text-decoration: none; }
+.topbar nav a:hover { color: #1d1d1f; text-decoration: none; }
 @media (max-width: 540px) {
   .topbar nav a { margin-left: 14px; font-size: 13px; }
 }
 
 /* ----- Hero (index only) ----- */
 .hero {
-  background: var(--el-gradient);
-  color: var(--el-paper);
+  background: #f6f7f9;
+  color: var(--el-ink);
   padding: 64px 24px 80px;
   text-align: center;
 }
@@ -95,7 +96,7 @@ a:hover { text-decoration: underline; }
   margin: 0 auto;
   font-size: 17px;
   font-weight: 500;
-  color: rgba(255,255,255,0.94);
+  color: #6e6e73;
 }
 
 /* ----- Document layout ----- */
@@ -197,8 +198,8 @@ th {
 .card a { font-weight: 700; }
 .card .sub { color: var(--el-stone); font-size: 14px; margin-top: 6px; }
 .card.accent {
-  background: linear-gradient(135deg, rgba(245,176,66,0.08) 0%, rgba(124,58,237,0.06) 100%);
-  border-color: rgba(124,58,237,0.18);
+  background: #f6f7f9;
+  border-color: rgba(29, 29, 31, 0.08);
 }
 
 /* Index primary grid */
@@ -335,21 +336,20 @@ th {
   color: var(--el-ink); cursor: pointer; }
 
 /* Hero */
-.el-hero { background: var(--el-gradient); color: var(--el-paper); text-align: center;
+.el-hero { background: #f6f7f9; color: var(--el-ink); text-align: center;
   padding: 96px 24px 104px; }
 .el-hero .lockup { width: 380px; max-width: 84%; height: auto; margin: 0 auto 22px; display: block; }
-.el-hero h1 { color: var(--el-paper); font-size: 40px; margin: 0 0 12px; }
-.el-hero p.tagline, .el-hero h1.tagline { font-size: 20px; font-weight: 600; margin: 0 0 6px; color: #fff; }
+.el-hero h1 { color: var(--el-ink); font-size: 40px; margin: 0 0 12px; }
+.el-hero p.tagline, .el-hero h1.tagline { font-size: 20px; font-weight: 600; margin: 0 0 6px; color: var(--el-ink); }
 .el-hero p.sub { max-width: 620px; margin: 0 auto 28px; font-size: 18px;
-  color: rgba(255,255,255,0.92); }
+  color: #6e6e73; }
 .el-hero__cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 
 /* Sections */
 .section { padding: 72px 0; }
 .section--tint { background: var(--el-cream); }
 .eyebrow { font-size: 13px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
-  background: var(--el-gradient-text); -webkit-background-clip: text; background-clip: text;
-  -webkit-text-fill-color: transparent; margin: 0 0 10px; }
+  color: #6e6e73; margin: 0 0 10px; }
 .section h2 { border: 0; font-size: 30px; margin: 0 0 28px; }
 
 /* Pillars */
@@ -391,13 +391,13 @@ th {
 .journal-item .dek { color: var(--el-stone); margin: 6px 0 0; }
 
 /* Story page */
-.story-hero { background: var(--el-gradient); color: var(--el-paper); padding: 72px 24px; }
-.story-hero .wrap { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.story-hero { background: #f6f7f9; color: var(--el-ink); padding: 72px 24px; text-align: center; }
+.story-hero .wrap { display: flex; align-items: center; justify-content: center; gap: 24px; flex-wrap: wrap; }
 .story-hero img.icon { width: 88px; height: 88px; border-radius: 20px; }
-.story-hero h1 { color: var(--el-paper); margin: 0 0 6px; }
-.story-hero .tag { font-size: 18px; color: rgba(255,255,255,0.92); }
+.story-hero h1 { color: var(--el-ink); margin: 0 0 6px; }
+.story-hero .tag { font-size: 18px; color: #6e6e73; }
 .story-hero .platform { font-size: 12px; font-weight: 700; letter-spacing: 0.06em;
-  text-transform: uppercase; color: rgba(255,255,255,0.8); margin: 8px 0 16px; }
+  text-transform: uppercase; color: #6e6e73; margin: 8px 0 16px; }
 .feature { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center;
   margin: 40px 0; }
 .feature:nth-child(even) .feature__shot { order: 2; }

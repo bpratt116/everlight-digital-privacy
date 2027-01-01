@@ -301,7 +301,7 @@ APPS['products/scorekeep/index.html'] = {
   name: 'Scorekeep',
   os: 'iOS',
   category: 'GameApplication',
-  url: `${ORIGIN}/products/scorekeep/`,
+  url: 'https://apps.apple.com/us/app/scorekeep-games/id6808758724',
   featureList: [
     'Real scoring rules for card, dice, and backyard games',
     'Freeform and Win Tracker stay free',
@@ -352,8 +352,6 @@ const PRODUCT_LIST = [
   { name: 'Halcyon', url: `${ORIGIN}/products/halcyon/` },
   { name: 'Liftpad', url: `${ORIGIN}/products/liftpad/` },
   { name: 'WordFind', url: `${ORIGIN}/products/wordfind/` },
-  { name: 'Persue Bible', url: `${ORIGIN}/products/persue-bible/` },
-  { name: 'Persue Prayer', url: `${ORIGIN}/products/persue-prayer/` },
   { name: 'Pasture', url: `${ORIGIN}/products/pasture/` },
 ];
 

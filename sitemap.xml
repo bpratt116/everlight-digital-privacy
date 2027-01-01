@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://everlight-digital.com/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -392,7 +392,7 @@
   </url>
   <url>
     <loc>https://everlight-digital.com/links.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -433,30 +433,6 @@
     <priority>0.2</priority>
   </url>
   <url>
-    <loc>https://everlight-digital.com/persue-bible/privacy.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://everlight-digital.com/persue-bible/support.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://everlight-digital.com/persue-prayer/privacy.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
-    <loc>https://everlight-digital.com/persue-prayer/support.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  <url>
     <loc>https://everlight-digital.com/pilgrim-music/friends-privacy.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
@@ -481,6 +457,36 @@
     <priority>0.2</priority>
   </url>
   <url>
+    <loc>https://everlight-digital.com/pray/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/pray/new/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/pray/next/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/pray/privacy/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://everlight-digital.com/pray/ready/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
     <loc>https://everlight-digital.com/prayerlist/privacy.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
@@ -494,7 +500,7 @@
   </url>
   <url>
     <loc>https://everlight-digital.com/privacy.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -506,19 +512,19 @@
   </url>
   <url>
     <loc>https://everlight-digital.com/products/halcyon/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/products/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://everlight-digital.com/products/liftpad/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -530,7 +536,7 @@
   </url>
   <url>
     <loc>https://everlight-digital.com/products/margin/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -542,19 +548,7 @@
   </url>
   <url>
     <loc>https://everlight-digital.com/products/pasture/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://everlight-digital.com/products/persue-bible/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://everlight-digital.com/products/persue-prayer/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -578,7 +572,7 @@
   </url>
   <url>
     <loc>https://everlight-digital.com/products/scorekeep/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>

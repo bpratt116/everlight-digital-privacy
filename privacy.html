@@ -57,8 +57,6 @@
   <li><strong>Halcyon</strong> — weather app with radar</li>
   <li><strong>Shepherd</strong> — pastoral-care platform for churches (web service at shepherd.everlight-digital.com)</li>
   <li><strong>Tally</strong> — zero-based envelope budgeting for individuals and couples (in development)</li>
-  <li><strong>Persue Bible</strong> — Bible reader with reading plans</li>
-  <li><strong>Persue Prayer</strong> — prayer journal and devotional app</li>
   <li><strong>Regen</strong> — recovery and training-load dashboard</li>
   <li><strong>WordFind</strong> — daily word-search puzzle</li>
 </ul>
@@ -94,7 +92,7 @@
 <p>We collect only the information needed to operate the apps. The categories vary by app.</p>
 
 <h3>Account Information</h3>
-<p>When you sign in to apps that require an account (Olive, Persue Bible, Persue Prayer), we receive:</p>
+<p>When you sign in to apps that require an account (Olive), we receive:</p>
 <ul>
   <li>Email address</li>
   <li>Name (if provided by Sign in with Apple or Google)</li>
@@ -148,7 +146,7 @@
 <table>
   <tr><th>Provider</th><th>Purpose</th><th>Apps</th></tr>
   <tr><td>Apple (Sign in with Apple, App Store, Push Notifications, CloudKit, HealthKit, WeatherKit)</td><td>Auth, distribution, push, sync, health data, weather data</td><td>All</td></tr>
-  <tr><td>Google Firebase (Authentication, Firestore, Cloud Functions, Crashlytics, Analytics)</td><td>Auth, sync, AI proxy, crash reporting, analytics</td><td>Olive, Pilgrim Bible (Analytics, Crashlytics), Persue Bible, Persue Prayer (in migration)</td></tr>
+  <tr><td>Google Firebase (Authentication, Firestore, Cloud Functions, Crashlytics, Analytics)</td><td>Auth, sync, AI proxy, crash reporting, analytics</td><td>Olive, Pilgrim Bible (Analytics, Crashlytics)</td></tr>
   <tr><td>TelemetryDeck</td><td>Anonymous usage analytics</td><td>Pilgrim Bible</td></tr>
   <tr><td>Anthropic (Claude API, accessed via our Cloud Functions proxy)</td><td>AI responses</td><td>Olive</td></tr>
   <tr><td>RevenueCat</td><td>Subscription management</td><td>Apps with subscriptions</td></tr>
@@ -175,8 +173,6 @@
 <h2 id="health">5. Health and Sensitive Data</h2>
 <p>Regen reads health data from Apple HealthKit when you grant permission. Health data is processed entirely on-device. We do not transmit, store, or share your HealthKit data.</p>
 <p>You can revoke HealthKit access at any time in <em>iOS Settings &gt; Privacy &amp; Security &gt; Health &gt; Regen</em>.</p>
-<p>Persue Prayer's mortification (sin tracking) entries and accountability check-ins are sensitive personal-reflection content. They are excluded from Spotlight indexing and stored in your private iCloud (CloudKit) container.</p>
-
 <h3>Tally Financial Data (Plaid)</h3>
 <p>Tally users on the Pro tier may optionally connect a bank, credit card, or other financial account through <a href="https://plaid.com/legal/">Plaid</a> to import transactions into their budget. When you connect an account:</p>
 <ul>
@@ -208,7 +204,7 @@
 <p>Shepherd is a business-to-business service used by churches. A church may store information about minors (for example a child's name, photo, birthday, grade, gender, household, and guardian relationships) as part of its pastoral-care records. <strong>Children do not register or use Shepherd themselves</strong> — all data is entered by the church's adult staff or volunteers, or synced from the church's own church-management system; Shepherd has no child-facing accounts and collects no information directly from children. For this minor data the <strong>church is the data controller</strong> and is responsible for obtaining any parental or guardian consent required by law (e.g. COPPA, or GDPR/UK GDPR children's-data rules); Everlight is a processor acting on the church's instructions. See the <a href="#shepherd">Shepherd section</a> below.</p>
 
 <h3>Other Apps</h3>
-<p>Halcyon, Persue Bible, Persue Prayer, Regen, and WordFind are not directed to children under 13 and do not knowingly collect personal information from children under 13. If we learn we have inadvertently collected such information, we will delete it.</p>
+<p>Halcyon, Regen, and WordFind are not directed to children under 13 and do not knowingly collect personal information from children under 13. If we learn we have inadvertently collected such information, we will delete it.</p>
 
 <p>Parents who believe a child has provided personal information should contact <a href="mailto:brendan@everlight-digital.com">brendan@everlight-digital.com</a>.</p>
 
@@ -341,8 +337,6 @@ Website: <a href="https://everlight-digital.com">everlight-digital.com</a></p>
   <li><a href="/olive/privacy">Olive</a> — household sharing, AI proxy, Kid Mode, analytics opt-out</li>
   <li><a href="/halcyon/privacy">Halcyon</a> — location, ads, ATT</li>
   <li><a href="/tally/">Tally</a> — solo or couples budgeting via CloudKit, optional Plaid bank linking, no advertising</li>
-  <li><a href="/persue-bible/privacy">Persue Bible</a> — Firebase Auth + CloudKit data</li>
-  <li><a href="/persue-prayer/privacy">Persue Prayer</a> — sensitive content handling, biometric lock</li>
   <li><a href="/regen/privacy">Regen</a> — HealthKit on-device only</li>
   <li><a href="/wordfind/privacy">WordFind</a> — local-only game data</li>
 </ul>

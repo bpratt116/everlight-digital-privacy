@@ -32,6 +32,11 @@ const NOT_A_PAGE = new Set([
   'uncap/index.html',
   'linger/index.html',
   'tally/index.html',
+  // Not Everlight products. Product URLs redirect to /products/.
+  'persue-bible/privacy.html',
+  'persue-bible/support.html',
+  'persue-prayer/privacy.html',
+  'persue-prayer/support.html',
 ]);
 
 /** Crawl weighting: marketing surfaces lead, legal boilerplate trails. */
