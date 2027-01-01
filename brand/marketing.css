@@ -196,20 +196,6 @@ body.mk .site-header nav a[aria-current="page"] { color: var(--mk-ink); }
 .mk-notes h3 { margin: 0 0 4px; font-size: 18px; }
 .mk-notes p { margin: 0; color: var(--mk-muted); }
 
-.mk-samples { display: grid; gap: 36px; }
-.mk-sample { text-align: center; }
-.mk-sample .label {
-  display: inline-block;
-  margin-bottom: 8px;
-  font-size: 13px;
-  font-weight: 650;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--mk-muted);
-}
-.mk-sample h3 { margin: 0 0 8px; font-size: 24px; }
-.mk-sample p { margin: 0 auto; max-width: 36em; color: var(--mk-muted); }
-
 .mk-prices {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
