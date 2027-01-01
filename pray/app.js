@@ -14,13 +14,16 @@
   var PUBLIC_ORIGIN = 'https://everlight-digital.com/pray/';
   var APP_PRIVACY = 'https://everlight-digital.com/prayerlist/privacy.html';
   var CONTACT = 'support@everlight-digital.com';
-  var PRIVACY_DATE = 2552;   // the day the privacy page last changed
+  var PRIVACY_DATE = 2556;   // the day the privacy page last changed
   // pt is the provider token from App Store Connect; left out until known.
   var APP_STORE = { url: 'https://apps.apple.com/app/id6813986018', ct: 'group-link', pt: '' };
   var MAX_ROWS = 60;
   // Far more than these pages can make. A short hostile link can unpack to
   // 32,000 rows, which would freeze a phone.
   var MOST_READ = 200;
+  // Same for line breaks: a 110-letter link can hold 60,000, and a text box
+  // that tall freezes the editing pages.
+  var MOST_LINES = 1000;
   var LONG_MESSAGE = 1000;
   var KEEP_TICKS_DAYS = 60;
 
@@ -135,6 +138,15 @@
 
   // ---- the link ------------------------------------------------------------
 
+  function tooBig(list) {
+    if (list.items.length > MOST_READ) { return true; }
+    var breaks = /[\n\v\f\r\u0085\u2028\u2029]/g, lines = (list.group.match(breaks) || []).length, i;
+    for (i = 0; i < list.items.length && lines <= MOST_LINES; i++) {
+      lines += (list.items[i].name.match(breaks) || []).length + (list.items[i].text.match(breaks) || []).length;
+    }
+    return lines > MOST_LINES;
+  }
+
   /** Finds a list in an address, or in a whole pasted message. */
   function open(text) {
     text = String(text || '');
@@ -144,7 +156,7 @@
     if (/\s/.test(text.trim())) { tries.push(text.slice(text.lastIndexOf('#') + 1).replace(/\s+/g, '')); }
     for (i = 0; i < tries.length; i++) {
       result = codec.decode(tries[i]);
-      if (result.list && result.list.items.length > MOST_READ) { result = { error: 'damaged' }; }
+      if (result.list && tooBig(result.list)) { result = { error: 'damaged' }; }
       if (result.list) {
         code = tries[i];
         code = code.slice(code.lastIndexOf('#') + 1).trim();
